@@ -1,0 +1,661 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6B3C31DE44D78FC007D07C50 /* SpelKrachtApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78AB3EBB133CBB1689F5C4F3; };
+		3080A175459752897D64B27C /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 058277D92006092F89C16FD4; };
+		D27906384DC485378A306414 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 058277D92006092F89C16FD4; };
+		E4C781999696DC8815607C72 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 058277D92006092F89C16FD4; };
+		25116101B3B93EB959DF3BE2 /* SpellingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5244EF6B4EFC2A7393C9000A; };
+		0001871A268A9AC7BA8101F9 /* SpacedRepetitionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C86F1FF85294277F0503D97; };
+		9C64B649598361C42C2F45D1 /* HomeDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77D85EEB4590C1E50FA7380A; };
+		E91326DCBB6F419CC69130B5 /* DrillSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E0E1CB9C73F75879942B57; };
+		7FE9A2D15FDA8887CD25A275 /* SkillMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F425FB563FBBBDFC860DE494; };
+		8EC14624A36DA937AD84DDF6 /* ParentOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A01BB80DA0443E0DD189C5; };
+		8FEEE075F10262E0E5BDAD7B /* ParentPortalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31687F2D6AE4C98D21E56A4; };
+		BFB15CBB2C730F75034F6076 /* TypingDrillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 340E719BFDF0D91C0D6EBFCA; };
+		6F74AF62A6E557B77434D2A2 /* QuickReflexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA45C2D0EF7A5B407DE59829; };
+		39384B3AFDBF252514FF912B /* MiniDicteeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18713BEAF2B78E0ED97DFFD6; };
+		D8520A09E343D0A4C5DD8802 /* FoutenjachtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20FF8BF0BF3CC5BF55A2672; };
+		30EBCD36AF12271C287EAD56 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6B7E0CF41EE925AF265C0D; };
+		B5BEEECF44CFBE27FEB434D6 /* ScreenTimeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13054B8626928E473A814CE8; };
+		BB07C44E0F2B4A189BF86081 /* YouTubeSentenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AF786E0F2BD1A9CB6991A09; };
+		C9A583471CEB9F4C87F397BF /* CloudKitSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28F862B67F6F91A225E7FA92; };
+		6294EB5860071B507347A1F7 /* DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8E62D0BE16BD779907A0460; };
+		6D29555D4CD66E99AD32FE8C /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65BA2EC29BE9CC0F23284A26; };
+		1D85FF38A6FDBB4FE8A5FB02 /* spelling_rules.json in Resources */ = {isa = PBXBuildFile; fileRef = F511EF7A77D95B229B5A1DF3; };
+		F92B59FE8CE047F47A2E726A /* seed_exercises.json in Resources */ = {isa = PBXBuildFile; fileRef = B7932FF26791E3B5121E88CB; };
+		98C1FDB23BA4847E986E1A83 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37E4D4511D6DE1D83D37BF1C; };
+		1488904E2F0C90F3DC5EBB9B /* SpelKrachtMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 405F0ABA01340FFF4A8074FA; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3F26029B3E5031F26F719CEA /* SpelKrachtShield.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 27A508B66817B18888812AE9; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3F5F601ABED2F0E5919A6F39 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 64BB617A438FFD8F663CD88E;
+			remoteInfo = SpelKrachtMonitor;
+		};
+		067DCEA5AB538655061A257E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71B6CC0C0A144B61AF0EE182;
+			remoteInfo = SpelKrachtShield;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		199C2D8D5AF51F28DFE89B22 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1488904E2F0C90F3DC5EBB9B /* SpelKrachtMonitor.appex in Embed Foundation Extensions */,
+				3F26029B3E5031F26F719CEA /* SpelKrachtShield.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		7EDBF0A262E2E31E41F2AAC0 /* SpelKracht.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpelKracht.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		405F0ABA01340FFF4A8074FA /* SpelKrachtMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SpelKrachtMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		27A508B66817B18888812AE9 /* SpelKrachtShield.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SpelKrachtShield.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		78AB3EBB133CBB1689F5C4F3 /* SpelKrachtApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpelKrachtApp.swift"; sourceTree = "<group>"; };
+		058277D92006092F89C16FD4 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppConfig.swift"; sourceTree = "<group>"; };
+		5244EF6B4EFC2A7393C9000A /* SpellingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpellingModels.swift"; sourceTree = "<group>"; };
+		8C86F1FF85294277F0503D97 /* SpacedRepetitionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpacedRepetitionEngine.swift"; sourceTree = "<group>"; };
+		77D85EEB4590C1E50FA7380A /* HomeDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeDashboardView.swift"; sourceTree = "<group>"; };
+		E5E0E1CB9C73F75879942B57 /* DrillSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DrillSessionView.swift"; sourceTree = "<group>"; };
+		F425FB563FBBBDFC860DE494 /* SkillMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SkillMapView.swift"; sourceTree = "<group>"; };
+		37A01BB80DA0443E0DD189C5 /* ParentOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ParentOverviewView.swift"; sourceTree = "<group>"; };
+		C31687F2D6AE4C98D21E56A4 /* ParentPortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ParentPortalView.swift"; sourceTree = "<group>"; };
+		340E719BFDF0D91C0D6EBFCA /* TypingDrillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TypingDrillView.swift"; sourceTree = "<group>"; };
+		FA45C2D0EF7A5B407DE59829 /* QuickReflexView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickReflexView.swift"; sourceTree = "<group>"; };
+		18713BEAF2B78E0ED97DFFD6 /* MiniDicteeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MiniDicteeView.swift"; sourceTree = "<group>"; };
+		A20FF8BF0BF3CC5BF55A2672 /* FoutenjachtView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FoutenjachtView.swift"; sourceTree = "<group>"; };
+		AD6B7E0CF41EE925AF265C0D /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeychainStore.swift"; sourceTree = "<group>"; };
+		13054B8626928E473A814CE8 /* ScreenTimeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScreenTimeManager.swift"; sourceTree = "<group>"; };
+		9AF786E0F2BD1A9CB6991A09 /* YouTubeSentenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "YouTubeSentenceService.swift"; sourceTree = "<group>"; };
+		28F862B67F6F91A225E7FA92 /* CloudKitSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CloudKitSyncService.swift"; sourceTree = "<group>"; };
+		C8E62D0BE16BD779907A0460 /* DeviceActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceActivityMonitorExtension.swift"; sourceTree = "<group>"; };
+		65BA2EC29BE9CC0F23284A26 /* ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShieldConfigurationExtension.swift"; sourceTree = "<group>"; };
+		F511EF7A77D95B229B5A1DF3 /* spelling_rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "spelling_rules.json"; sourceTree = "<group>"; };
+		B7932FF26791E3B5121E88CB /* seed_exercises.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seed_exercises.json"; sourceTree = "<group>"; };
+		37E4D4511D6DE1D83D37BF1C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		16748DD6D5C707B88BF6AFCC /* AppBase.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "AppBase.xcconfig"; sourceTree = "<group>"; };
+		F37F2B14EC8AE90884D196A1 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Secrets.xcconfig"; sourceTree = "<group>"; };
+		155FC957F262F6BA2839473F /* Secrets.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Secrets.xcconfig.example"; sourceTree = "<group>"; };
+		531897CDC33825842864AEAD /* SpelKracht-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "SpelKracht-Info.plist"; sourceTree = "<group>"; };
+		F2DB3F29774664310C91D53C /* SpelKracht.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "SpelKracht.entitlements"; sourceTree = "<group>"; };
+		A00847CEB662886048FA90B7 /* SpelKrachtMonitor-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "SpelKrachtMonitor-Info.plist"; sourceTree = "<group>"; };
+		23699CDB3A24F2B53A7528E3 /* SpelKrachtMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "SpelKrachtMonitor.entitlements"; sourceTree = "<group>"; };
+		BD3A97AC9FC70D6690DCA6AF /* SpelKrachtShield-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "SpelKrachtShield-Info.plist"; sourceTree = "<group>"; };
+		A1D17DE9F0432E636E89C3FC /* SpelKrachtShield.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "SpelKrachtShield.entitlements"; sourceTree = "<group>"; };
+		6F23D92AACE1881314DDF34D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "README.md"; sourceTree = "<group>"; };
+		B3D8FC7CF207397C22AFB388 /* BLUEPRINT.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "BLUEPRINT.md"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBC3DC8B518A59C56BD437BE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F87E62113A2B892ED3A092D8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				A9012353AFD6A66EB75D4BE2 /* Sources */,
+				6535E22FD64924580060AA5F /* Data */,
+				A024F06580C79B7582C3806A /* Resources */,
+				5619E268CFFE28118C19FC6A /* Config */,
+				6F23D92AACE1881314DDF34D /* README.md */,
+				B3D8FC7CF207397C22AFB388 /* BLUEPRINT.md */,
+				00C45FD35CB0F9C5F764F070 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		91468586F9881985D065A03B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				78AB3EBB133CBB1689F5C4F3 /* SpelKrachtApp.swift */,
+				058277D92006092F89C16FD4 /* AppConfig.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		A9012353AFD6A66EB75D4BE2 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				91468586F9881985D065A03B /* App */,
+				D40CDA4BC33432C558328A29 /* Models */,
+				CDEB381DCE73DCBC4CC4FA5A /* Views */,
+				EF972FBDF6EB970E6AA4CC4F /* Services */,
+				0D38C40E88CBB761411D0B4D /* Extensions */,
+			);
+			path = "Sources";
+			sourceTree = "<group>";
+		};
+		D40CDA4BC33432C558328A29 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5244EF6B4EFC2A7393C9000A /* SpellingModels.swift */,
+				8C86F1FF85294277F0503D97 /* SpacedRepetitionEngine.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		CDEB381DCE73DCBC4CC4FA5A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				77D85EEB4590C1E50FA7380A /* HomeDashboardView.swift */,
+				E5E0E1CB9C73F75879942B57 /* DrillSessionView.swift */,
+				F425FB563FBBBDFC860DE494 /* SkillMapView.swift */,
+				37A01BB80DA0443E0DD189C5 /* ParentOverviewView.swift */,
+				C31687F2D6AE4C98D21E56A4 /* ParentPortalView.swift */,
+				FDEDC488D6FA72B9708C35F8 /* DrillComponents */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		FDEDC488D6FA72B9708C35F8 /* DrillComponents */ = {
+			isa = PBXGroup;
+			children = (
+				340E719BFDF0D91C0D6EBFCA /* TypingDrillView.swift */,
+				FA45C2D0EF7A5B407DE59829 /* QuickReflexView.swift */,
+				18713BEAF2B78E0ED97DFFD6 /* MiniDicteeView.swift */,
+				A20FF8BF0BF3CC5BF55A2672 /* FoutenjachtView.swift */,
+			);
+			path = "DrillComponents";
+			sourceTree = "<group>";
+		};
+		EF972FBDF6EB970E6AA4CC4F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AD6B7E0CF41EE925AF265C0D /* KeychainStore.swift */,
+				13054B8626928E473A814CE8 /* ScreenTimeManager.swift */,
+				9AF786E0F2BD1A9CB6991A09 /* YouTubeSentenceService.swift */,
+				28F862B67F6F91A225E7FA92 /* CloudKitSyncService.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		0D38C40E88CBB761411D0B4D /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				C8E62D0BE16BD779907A0460 /* DeviceActivityMonitorExtension.swift */,
+				65BA2EC29BE9CC0F23284A26 /* ShieldConfigurationExtension.swift */,
+			);
+			path = "Extensions";
+			sourceTree = "<group>";
+		};
+		6535E22FD64924580060AA5F /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F511EF7A77D95B229B5A1DF3 /* spelling_rules.json */,
+				B7932FF26791E3B5121E88CB /* seed_exercises.json */,
+			);
+			path = "Data";
+			sourceTree = "<group>";
+		};
+		A024F06580C79B7582C3806A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				37E4D4511D6DE1D83D37BF1C /* Assets.xcassets */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		5619E268CFFE28118C19FC6A /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				16748DD6D5C707B88BF6AFCC /* AppBase.xcconfig */,
+				F37F2B14EC8AE90884D196A1 /* Secrets.xcconfig */,
+				155FC957F262F6BA2839473F /* Secrets.xcconfig.example */,
+				531897CDC33825842864AEAD /* SpelKracht-Info.plist */,
+				F2DB3F29774664310C91D53C /* SpelKracht.entitlements */,
+				A00847CEB662886048FA90B7 /* SpelKrachtMonitor-Info.plist */,
+				23699CDB3A24F2B53A7528E3 /* SpelKrachtMonitor.entitlements */,
+				BD3A97AC9FC70D6690DCA6AF /* SpelKrachtShield-Info.plist */,
+				A1D17DE9F0432E636E89C3FC /* SpelKrachtShield.entitlements */,
+			);
+			path = "Config";
+			sourceTree = "<group>";
+		};
+		00C45FD35CB0F9C5F764F070 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7EDBF0A262E2E31E41F2AAC0 /* SpelKracht.app */,
+				405F0ABA01340FFF4A8074FA /* SpelKrachtMonitor.appex */,
+				27A508B66817B18888812AE9 /* SpelKrachtShield.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D0531D4EDF1F35BBEC0C9B36 /* SpelKracht */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "SpelKracht" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+				199C2D8D5AF51F28DFE89B22 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1B1D4455605E124A00AEF4A2 /* PBXTargetDependency */,
+				76F1CEC01776FB04B8F5AA28 /* PBXTargetDependency */,
+			);
+			name = SpelKracht;
+			productName = SpelKracht;
+			productReference = 7EDBF0A262E2E31E41F2AAC0 /* SpelKracht.app */;
+			productType = "com.apple.product-type.application";
+		};
+		64BB617A438FFD8F663CD88E /* SpelKrachtMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A669137C9D3449F583DADD9 /* Build configuration list for PBXNativeTarget "SpelKrachtMonitor" */;
+			buildPhases = (
+				9F9F1DD101F7029EEC4F98C1 /* Sources */,
+				EBC3DC8B518A59C56BD437BE /* Frameworks */,
+				A9157C3FE5479722FEB5A381 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpelKrachtMonitor;
+			productName = SpelKrachtMonitor;
+			productReference = 405F0ABA01340FFF4A8074FA /* SpelKrachtMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		71B6CC0C0A144B61AF0EE182 /* SpelKrachtShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5D1C3B987DA54E7F3448558 /* Build configuration list for PBXNativeTarget "SpelKrachtShield" */;
+			buildPhases = (
+				126C345D174A5167D999062A /* Sources */,
+				F87E62113A2B892ED3A092D8 /* Frameworks */,
+				87D84C50FAD7F5AE627A5B20 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpelKrachtShield;
+			productName = SpelKrachtShield;
+			productReference = 27A508B66817B18888812AE9 /* SpelKrachtShield.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					D0531D4EDF1F35BBEC0C9B36 = {
+						DevelopmentTeam = K5JTZ858S5;
+						ProvisioningStyle = Automatic;
+					};
+					64BB617A438FFD8F663CD88E = {
+						DevelopmentTeam = K5JTZ858S5;
+						ProvisioningStyle = Automatic;
+					};
+					71B6CC0C0A144B61AF0EE182 = {
+						DevelopmentTeam = K5JTZ858S5;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "SpelKracht" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "nl-BE";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"nl-BE",
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 00C45FD35CB0F9C5F764F070 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0531D4EDF1F35BBEC0C9B36 /* SpelKracht */,
+				64BB617A438FFD8F663CD88E /* SpelKrachtMonitor */,
+				71B6CC0C0A144B61AF0EE182 /* SpelKrachtShield */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D85FF38A6FDBB4FE8A5FB02 /* spelling_rules.json in Resources */,
+				F92B59FE8CE047F47A2E726A /* seed_exercises.json in Resources */,
+				98C1FDB23BA4847E986E1A83 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9157C3FE5479722FEB5A381 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87D84C50FAD7F5AE627A5B20 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B3C31DE44D78FC007D07C50 /* SpelKrachtApp.swift in Sources */,
+				3080A175459752897D64B27C /* AppConfig.swift in Sources */,
+				25116101B3B93EB959DF3BE2 /* SpellingModels.swift in Sources */,
+				0001871A268A9AC7BA8101F9 /* SpacedRepetitionEngine.swift in Sources */,
+				9C64B649598361C42C2F45D1 /* HomeDashboardView.swift in Sources */,
+				E91326DCBB6F419CC69130B5 /* DrillSessionView.swift in Sources */,
+				7FE9A2D15FDA8887CD25A275 /* SkillMapView.swift in Sources */,
+				8EC14624A36DA937AD84DDF6 /* ParentOverviewView.swift in Sources */,
+				8FEEE075F10262E0E5BDAD7B /* ParentPortalView.swift in Sources */,
+				BFB15CBB2C730F75034F6076 /* TypingDrillView.swift in Sources */,
+				6F74AF62A6E557B77434D2A2 /* QuickReflexView.swift in Sources */,
+				39384B3AFDBF252514FF912B /* MiniDicteeView.swift in Sources */,
+				D8520A09E343D0A4C5DD8802 /* FoutenjachtView.swift in Sources */,
+				30EBCD36AF12271C287EAD56 /* KeychainStore.swift in Sources */,
+				B5BEEECF44CFBE27FEB434D6 /* ScreenTimeManager.swift in Sources */,
+				BB07C44E0F2B4A189BF86081 /* YouTubeSentenceService.swift in Sources */,
+				C9A583471CEB9F4C87F397BF /* CloudKitSyncService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F9F1DD101F7029EEC4F98C1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D27906384DC485378A306414 /* AppConfig.swift in Sources */,
+				6294EB5860071B507347A1F7 /* DeviceActivityMonitorExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		126C345D174A5167D999062A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4C781999696DC8815607C72 /* AppConfig.swift in Sources */,
+				6D29555D4CD66E99AD32FE8C /* ShieldConfigurationExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1B1D4455605E124A00AEF4A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 64BB617A438FFD8F663CD88E /* SpelKrachtMonitor */;
+			targetProxy = 3F5F601ABED2F0E5919A6F39 /* PBXContainerItemProxy */;
+		};
+		76F1CEC01776FB04B8F5AA28 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71B6CC0C0A144B61AF0EE182 /* SpelKrachtShield */;
+			targetProxy = 067DCEA5AB538655061A257E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E3EBCBBFB33611052F1F254E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		45A51FDE45C8C9313F9CC216 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		754064D2901B6752E802BA06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 16748DD6D5C707B88BF6AFCC /* AppBase.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/SpelKracht.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/SpelKracht-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "be.perfectgenoeg.spelkracht";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		831F0B0E7AD0243B76867D45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 16748DD6D5C707B88BF6AFCC /* AppBase.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/SpelKracht.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/SpelKracht-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "be.perfectgenoeg.spelkracht";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		D7313943C313E405681F503A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/SpelKrachtMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/SpelKrachtMonitor-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "be.perfectgenoeg.spelkracht.Monitor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		860A4EF9A910B174B91D6341 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/SpelKrachtMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/SpelKrachtMonitor-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "be.perfectgenoeg.spelkracht.Monitor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		4FD6D8EB9521E28857B8F571 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/SpelKrachtShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/SpelKrachtShield-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "be.perfectgenoeg.spelkracht.Shield";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		0860646165BA31ED8292C62D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/SpelKrachtShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K5JTZ858S5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/SpelKrachtShield-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "be.perfectgenoeg.spelkracht.Shield";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "SpelKracht" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3EBCBBFB33611052F1F254E /* Debug */,
+				45A51FDE45C8C9313F9CC216 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "SpelKracht" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				754064D2901B6752E802BA06 /* Debug */,
+				831F0B0E7AD0243B76867D45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A669137C9D3449F583DADD9 /* Build configuration list for PBXNativeTarget "SpelKrachtMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7313943C313E405681F503A /* Debug */,
+				860A4EF9A910B174B91D6341 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5D1C3B987DA54E7F3448558 /* Build configuration list for PBXNativeTarget "SpelKrachtShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FD6D8EB9521E28857B8F571 /* Debug */,
+				0860646165BA31ED8292C62D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

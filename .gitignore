@@ -1,0 +1,8 @@
+# Local secrets (never commit)
+Config/Secrets.xcconfig
+
+# Xcode & macOS
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.DS_Store

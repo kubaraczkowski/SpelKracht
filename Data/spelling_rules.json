@@ -1,0 +1,146 @@
+[
+  {
+    "id": "basis.g_ch",
+    "category": "Klanken & Woordbeeld",
+    "title": "g of ch (toch, nog/noch, ligt/licht)",
+    "tier": 1,
+    "shortRule": "Na een korte klinker voor een t schrijf je meestal 'ch' (echt, licht, verplicht), behalve bij werkwoorden waarvan de stam op g eindigt (hij ligt, hij legt). Onthoud ook vaste woorden: toch, zich, lachen.",
+    "examples": ["toch (niet: tog)", "hij ligt (liggen) vs. het licht", "nog een keer vs. noch dit, noch dat"]
+  },
+  {
+    "id": "basis.ei_ij_au_ou",
+    "category": "Klanken & Woordbeeld",
+    "title": "ei/ij en au/ou (homofonen)",
+    "tier": 1,
+    "shortRule": "Sommige woorden klinken identiek maar betekenen iets anders. Kijk naar de context: leiden (aanvoeren) vs. lijden (pijn hebben), stijl (mode/manier) vs. steil (schuin), peil (niveau) vs. pijl (boog).",
+    "examples": ["stijl vs. steil", "leiden vs. lijden", "peil vs. pijl", "rauw vs. rouw"]
+  },
+  {
+    "id": "basis.verlengingsregel",
+    "category": "Klanken & Woordbeeld",
+    "title": "d of t aan het einde (verlengen)",
+    "tier": 1,
+    "shortRule": "Hoor je een t aan het einde van een zelfstandig of bijvoeglijk naamwoord? Maak het woord langer: honden -> hond, harde -> hard, harten -> hart.",
+    "examples": ["hard (harde) vs. hart (harten)", "wand (wanden) vs. want", "hoofd (hoofden)"]
+  },
+  {
+    "id": "basis.lettergrepen",
+    "category": "Klanken & Woordbeeld",
+    "title": "Klinkerverenkeling & medeklinkerverdubbeling",
+    "tier": 1,
+    "shortRule": "Lange klinker aan het einde van een lettergreep -> één klinker (bo-men). Korte klinker aan het einde -> dubbele medeklinker (bom-men, on-mid-del-lijk, ver-ras-sing).",
+    "examples": ["onmiddellijk", "verrassing", "bomen vs. bommen", "weten vs. wetten"]
+  },
+  {
+    "id": "ww.tt_inversie",
+    "category": "Werkwoorden — Basis",
+    "title": "Tegenwoordige tijd (d/t & inversie)",
+    "tier": 2,
+    "shortRule": "Ik = stam; jij/hij/zij/u = stam + t. Staat 'jij/je' direct achter de persoonsvorm (inversie)? Dan vervalt de -t! (Vind jij dat leuk? Maar: Vindt hij dat leuk?)",
+    "examples": ["vind jij vs. vindt hij", "word jij vs. wordt u", "houdt hij vs. houd je"]
+  },
+  {
+    "id": "ww.kofschip_vt_vd",
+    "category": "Werkwoorden — Basis",
+    "title": "'t Kofschip-x (verleden tijd & voltooid deelwoord)",
+    "tier": 2,
+    "shortRule": "Neem de infinitief min -en. Eindigt die op een letter uit x-t-c-f-k-s-ch-p? Dan -te(n) / -t. Anders -de(n) / -d. Let op v en z: verhuizen -> verhuiz -> verhuisde, verhuisd!",
+    "examples": ["verhuizen -> verhuisde / verhuisd", "beloven -> beloofde / beloofd", "straffen -> strafte / gestraft"]
+  },
+  {
+    "id": "ww.dubbel_dd_tt",
+    "category": "Werkwoorden — Basis",
+    "title": "Dubbele dd of tt in de verleden tijd",
+    "tier": 2,
+    "shortRule": "Eindigt de stam al op d of t, dan komt er in de verleden tijd gewoon -de of -te bij: antwoord + de = antwoordde, rust + te = rustte. In het voltooid deelwoord nooit dubbel: geantwoord, gerust.",
+    "examples": ["hij antwoordde vs. hij heeft geantwoord", "zij meldde vs. zij heeft gemeld", "hij rustte vs. hij heeft gerust"]
+  },
+  {
+    "id": "ww.gebeurt_gebeurd",
+    "category": "Werkwoorden — Basis",
+    "title": "Persoonsvorm vs. voltooid deelwoord",
+    "tier": 2,
+    "shortRule": "Staat er een hulpwerkwoord (is, heeft, wordt, werd)? Dan is het een voltooid deelwoord (gebeurd, verwacht). Zonder hulpwerkwoord is het de persoonsvorm (wat gebeurt er?).",
+    "examples": ["Wat gebeurt er? vs. Wat is er gebeurd?", "Hij belooft vs. Hij heeft beloofd"]
+  },
+  {
+    "id": "ww.bijvoeglijk_vd",
+    "category": "Werkwoorden — Gevorderd",
+    "title": "Bijvoeglijk gebruikt voltooid deelwoord",
+    "tier": 3,
+    "shortRule": "Een bijvoeglijk gebruikt voltooid deelwoord schrijf je zo kort mogelijk (voltooid deelwoord + e): de verbrande taart, de vergrote foto. Alleen na een korte klinker verdubbel je de medeklinker voor de uitspraak: de geredde hond.",
+    "examples": ["de verbrande taart (niet: verbrandde)", "de vergrote foto (niet: vergrootte)", "de geredde hond"]
+  },
+  {
+    "id": "ww.engelse_leenww",
+    "category": "Werkwoorden — Gevorderd",
+    "title": "Engelse leenwerkwoorden",
+    "tier": 3,
+    "shortRule": "Pas de Nederlandse regels toe op de klank van de stam: updaten -> geüpdatet (trema na ge-), downloaden -> gedownload, crashen -> gecrasht, liken -> geliket, sms'en -> gesmst.",
+    "examples": ["geüpdatet", "gedownload", "gecrasht", "geliket", "gesmst", "geüpload"]
+  },
+  {
+    "id": "sam.aaneen_los",
+    "category": "Samenstellingen",
+    "title": "Aaneenschrijven vs. los (Engelse ziekte)",
+    "tier": 3,
+    "shortRule": "In het Nederlands schrijf je samenstellingen aan elkaar (langetermijnplanning, socialemediabeleid). Let ook op betekenisverschil: een teveel (zn.) vs. te veel tijd; een tekort (zn.) vs. te kort; tenminste (althans) vs. ten minste (minimaal).",
+    "examples": ["langetermijnplanning", "teveel vs. te veel", "tekort vs. te kort", "tenminste vs. ten minste"]
+  },
+  {
+    "id": "sam.tussen_n",
+    "category": "Samenstellingen",
+    "title": "Tussen-n in samenstellingen",
+    "tier": 3,
+    "shortRule": "Heeft het eerste deel uitsluitend een meervoud op -en? Dan schrijf je een tussen-n (pannenkoek, hondenweer, kippenvel). Geen -n bij unieke dingen (zonneschijn, maneschijn), versterkingen (beregoed) of als het eerste deel geen -en-meervoud heeft (rijstebrij).",
+    "examples": ["pannenkoek", "hondenweer", "zonneschijn (geen n)", "beregoed (geen n)", "rijstebrij (geen n)"]
+  },
+  {
+    "id": "sam.tussen_s",
+    "category": "Samenstellingen",
+    "title": "Tussen-s in samenstellingen",
+    "tier": 3,
+    "shortRule": "Hoor je een s-klank tussen de twee delen van een samenstelling, dan schrijf je een -s (stationschef, arbeidsmarkt, stadsbestuur, vriendschapsband), ook als het tweede deel met een s of z begint (universiteitsstad).",
+    "examples": ["stationschef", "arbeidsmarkt", "universiteitsstad", "vriendschapsband"]
+  },
+  {
+    "id": "tekens.koppelteken",
+    "category": "Tekens in Woorden",
+    "title": "Koppelteken (klinkerbotsing & combinaties)",
+    "tier": 3,
+    "shortRule": "Gebruik een koppelteken bij klinkerbotsing in samenstellingen (auto-ongeluk, zee-egel), bij afkortingen/cijfers (tv-programma, A4-formaat), voorvoegsels zoals ex-/niet-/oud- (ex-vriend, niet-roker) en gelijkwaardige delen (zwart-wit).",
+    "examples": ["auto-ongeluk", "zee-egel", "tv-programma", "ex-vriend", "zwart-wit"]
+  },
+  {
+    "id": "tekens.trema",
+    "category": "Tekens in Woorden",
+    "title": "Trema / deelteken",
+    "tier": 3,
+    "shortRule": "Bij klinkerbotsing binnen één woord (geen samenstelling) zet je een trema op de eerste klinker van de nieuwe lettergreep: zeeën, reëel, coördineren, bacteriën, geïnteresseerd, beïnvloeden.",
+    "examples": ["zeeën", "reëel", "coördineren", "bacteriën", "geïnteresseerd"]
+  },
+  {
+    "id": "tekens.apostrof",
+    "category": "Tekens in Woorden",
+    "title": "Apostrof (meervoud, bezit & verkleinwoord)",
+    "tier": 3,
+    "shortRule": "Apostrof bij meervoud op -s na een enkele lange klinker (auto's, hobby's, baby's) maar NIET na een tweeklank of accent (bureaus, cafés). Bezits-s na sisklank krijgt enkel apostrof (Lars' boek), na lange klinker 's (Anna's fiets).",
+    "examples": ["auto's vs. bureaus", "hobby's vs. cafés", "Lars' boek", "oma'tje"]
+  },
+  {
+    "id": "leen.woorden",
+    "category": "Leenwoorden & Hoofdletters",
+    "title": "Frequente leenwoorden (Frans/Grieks/Latijn)",
+    "tier": 3,
+    "shortRule": "Onthoud lastige klank-tekenkoppelingen in veelgebruikte school- en examenwoorden: c/k, th/t, ph/f, y/i en dubbele medeklinkers (enthousiast, financieel, psychologie, parallel, interessant, abonnement, milieu).",
+    "examples": ["enthousiast", "financieel", "psychologie", "parallel", "abonnement", "milieu"]
+  },
+  {
+    "id": "hoofd.letters",
+    "category": "Leenwoorden & Hoofdletters",
+    "title": "Hoofdletters en kleine letters",
+    "tier": 2,
+    "shortRule": "Talen, landen, volkeren en afleidingen krijgen een hoofdletter (Nederlands, Belgisch, Antwerps). Historische periodes zoals de middeleeuwen, gewone windstreken (het zuiden) en het internet schrijf je met kleine letter; oorlogen en specifieke regio's met hoofdletter (de Tweede Wereldoorlog, het Midden-Oosten).",
+    "examples": ["Belgisch, Nederlands", "de middeleeuwen", "het zuiden vs. het Midden-Oosten", "de Tweede Wereldoorlog"]
+  }
+]
