@@ -61,9 +61,28 @@ struct ParentPortalView: View {
         .navigationTitle(isStandaloneParentMode ? "Instellingen" : "Ouderportaal")
         .onAppear {
             geminiAPIKeyInput = KeychainStore.loadKeychainGeminiAPIKey()
+            let legacyDefaults: Set<[String]> = [
+                ["UCX6OQ3DkcsbYNE6H8uQQuVA", "UCY1kMZp36IQSyNx_9h4mpCg"],
+                [
+                    "UCX6OQ3DkcsbYNE6H8uQQuVA", "UCY1kMZp36IQSyNx_9h4mpCg",
+                    "UCd6vEDS3SOhWbXZrxbrf_bw", "UCMiJRAwDNSNzuYeN2uWa0pA",
+                    "UCBJycsmduvYEL83R_U4JriQ", "@TimonVerbeeck",
+                    "UCWV3obpZVGgJ3j9FVhEjF2Q", "UCtI0Hodo5o5dUb67FeUjDeA",
+                    "UCSUu1lih2RifWkKtDOJdsBA", "UCB_qr75-ydFVKSF9Dmo6izg",
+                    "UCHnyfMqiRRG1u-2MsSQLbXA"
+                ]
+            ]
             if let savedChannels = AppConfig.sharedDefaults.stringArray(forKey: AppConfig.SharedKey.youtubeChannelIDs),
-               !savedChannels.isEmpty {
-                channelInput = savedChannels.joined(separator: ",")
+               !savedChannels.isEmpty,
+               !legacyDefaults.contains(savedChannels) {
+                let filtered = savedChannels.filter { $0 != "UCB_qr75-ydFVKSF9Dmo6izg" }
+                channelInput = filtered.joined(separator: ",")
+                if filtered != savedChannels {
+                    AppConfig.sharedDefaults.set(filtered, forKey: AppConfig.SharedKey.youtubeChannelIDs)
+                }
+            } else {
+                channelInput = AppConfig.defaultYouTubeChannelIDs.joined(separator: ",")
+                AppConfig.sharedDefaults.set(AppConfig.defaultYouTubeChannelIDs, forKey: AppConfig.SharedKey.youtubeChannelIDs)
             }
             screenTime.refreshAuthorizationStatus()
         }
@@ -196,9 +215,16 @@ struct ParentPortalView: View {
                         KeychainStore.saveGeminiAPIKey(newValue)
                     }
 
-                    TextField("YouTube Channel IDs (komma-gescheiden)", text: $channelInput)
+                    TextField("YouTube Channel IDs of @handles (komma-gescheiden)", text: $channelInput)
                         .autocorrectionDisabled(true)
                         .textInputAutocapitalization(.never)
+
+                    Button("Herstel standaardkanalen (10 kanalen)") {
+                        channelInput = AppConfig.defaultYouTubeChannelIDs.joined(separator: ",")
+                        AppConfig.sharedDefaults.set(AppConfig.defaultYouTubeChannelIDs, forKey: AppConfig.SharedKey.youtubeChannelIDs)
+                        statusMessage = "10 YouTube-kanalen ingesteld."
+                    }
+                    .font(.caption)
 
                     Button {
                         Task { await refreshYouTubeSentences() }

@@ -90,6 +90,7 @@ struct SpelKrachtApp: App {
                     screenTime.refreshDailyResetIfNeeded()
                     screenTime.refreshAuthorizationStatus()
                     await cloudSync.pullParentUpdates(context: modelContainer.mainContext)
+                    await YouTubeSentenceService.shared.autoRefreshIfNeeded(context: modelContainer.mainContext)
                 }
         }
         .modelContainer(modelContainer)

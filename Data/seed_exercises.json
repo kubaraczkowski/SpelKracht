@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "locale": "nl-BE",
   "exercises": [
     {
@@ -19,7 +19,12 @@
       "ruleId": "basis.g_ch",
       "mode": "quick_reflex",
       "promptSentence": "In die bunker was er ___ daglicht ___ wifi.",
-      "options": ["nog ... nog", "noch ... noch", "nog ... noch", "noch ... nog"],
+      "options": [
+        "nog ... nog",
+        "noch ... noch",
+        "nog ... noch",
+        "noch ... nog"
+      ],
       "expectedAnswer": "noch ... noch",
       "caseSensitive": false,
       "explanation": "Bij een dubbele ontkenning ('niet het ene en niet het andere') gebruik je 'noch ... noch' met ch.",
@@ -55,7 +60,10 @@
       "ruleId": "basis.g_ch",
       "mode": "quick_reflex",
       "promptSentence": "Voor het examen fysica is een rekenmachine ___.",
-      "options": ["verpligt", "verplicht"],
+      "options": [
+        "verpligt",
+        "verplicht"
+      ],
       "expectedAnswer": "verplicht",
       "caseSensitive": false,
       "explanation": "Na een korte klinker voor een 't' schrijf je bijna altijd 'ch': verplicht.",
@@ -78,7 +86,10 @@
       "ruleId": "basis.ei_ij_au_ou",
       "mode": "quick_reflex",
       "promptSentence": "De klim in de Alpen was zo ___ dat bijna iedereen moest afstappen.",
-      "options": ["steil", "stijl"],
+      "options": [
+        "steil",
+        "stijl"
+      ],
       "expectedAnswer": "steil",
       "caseSensitive": false,
       "explanation": "'Steil' (met korte ei) betekent schuin omhoog. 'Stijl' (met lange ij) betekent manier of mode.",
@@ -114,7 +125,10 @@
       "ruleId": "basis.verlengingsregel",
       "mode": "quick_reflex",
       "promptSentence": "Na die strafschop klopte zijn ___ in zijn keel.",
-      "options": ["hard", "hart"],
+      "options": [
+        "hard",
+        "hart"
+      ],
       "expectedAnswer": "hart",
       "caseSensitive": false,
       "explanation": "Verleng het woord: harten -> dus 'hart' met een t.",
@@ -162,7 +176,10 @@
       "ruleId": "ww.tt_inversie",
       "mode": "quick_reflex",
       "promptSentence": "___ jij die nieuwe video echt beter dan de vorige?",
-      "options": ["Vind", "Vindt"],
+      "options": [
+        "Vind",
+        "Vindt"
+      ],
       "expectedAnswer": "Vind",
       "caseSensitive": false,
       "explanation": "'Jij' staat achter de persoonsvorm (inversie) -> geen -t: Vind jij.",
@@ -185,7 +202,10 @@
       "ruleId": "ww.tt_inversie",
       "mode": "quick_reflex",
       "promptSentence": "Wanneer ___ je eigenlijk zestien jaar?",
-      "options": ["word", "wordt"],
+      "options": [
+        "word",
+        "wordt"
+      ],
       "expectedAnswer": "word",
       "caseSensitive": false,
       "explanation": "'Je' is hier het onderwerp achter de persoonsvorm (inversie) -> stam zonder t: word je.",
@@ -232,7 +252,11 @@
       "ruleId": "ww.kofschip_vt_vd",
       "mode": "quick_reflex",
       "promptSentence": "Hij heeft zijn belofte aan de kijkers volledig ___.",
-      "options": ["vervuld", "vervult", "vervulde"],
+      "options": [
+        "vervuld",
+        "vervult",
+        "vervulde"
+      ],
       "expectedAnswer": "vervuld",
       "caseSensitive": false,
       "explanation": "Voltooid deelwoord van 'vervullen': de 'l' zit niet in 't kofschip-x -> vervuld.",
@@ -268,7 +292,11 @@
       "ruleId": "ww.dubbel_dd_tt",
       "mode": "quick_reflex",
       "promptSentence": "De coureur ___ zich tijdens de kwalificatie meteen bij de wedstrijdleiding.",
-      "options": ["melde", "meldde", "meldt"],
+      "options": [
+        "melde",
+        "meldde",
+        "meldt"
+      ],
       "expectedAnswer": "meldde",
       "caseSensitive": false,
       "explanation": "Verleden tijd van 'melden': stam meld + de = meldde.",
@@ -303,7 +331,11 @@
       "ruleId": "ww.gebeurt_gebeurd",
       "mode": "quick_reflex",
       "promptSentence": "Niemand snapte wat er tijdens de laatste pitstop was ___.",
-      "options": ["gebeurt", "gebeurd", "gebeurde"],
+      "options": [
+        "gebeurt",
+        "gebeurd",
+        "gebeurde"
+      ],
       "expectedAnswer": "gebeurd",
       "caseSensitive": false,
       "explanation": "Er staat een hulpwerkwoord ('was') -> voltooid deelwoord: gebeurd (r zit niet in 't kofschip).",
@@ -339,7 +371,11 @@
       "ruleId": "ww.bijvoeglijk_vd",
       "mode": "quick_reflex",
       "promptSentence": "Op de ___ foto kon je het kenteken plots duidelijk lezen.",
-      "options": ["vergrote", "vergrootte", "vergrootten"],
+      "options": [
+        "vergrote",
+        "vergrootte",
+        "vergrootten"
+      ],
       "expectedAnswer": "vergrote",
       "caseSensitive": false,
       "explanation": "Bijvoeglijk gebruikt voltooid deelwoord: zo kort mogelijk -> vergrote (open lettergreep: één o, één t).",
@@ -386,7 +422,11 @@
       "ruleId": "ww.engelse_leenww",
       "mode": "quick_reflex",
       "promptSentence": "Ik heb de nieuwe update van het spel eindelijk ___.",
-      "options": ["gedownload", "gedownloadt", "gedownloaded"],
+      "options": [
+        "gedownload",
+        "gedownloadt",
+        "gedownloaded"
+      ],
       "expectedAnswer": "gedownload",
       "caseSensitive": false,
       "explanation": "De stam eindigt al op een d-klank ('download') -> nooit een dubbele d of -ed: gedownload.",
@@ -421,7 +461,12 @@
       "ruleId": "ww.engelse_leenww",
       "mode": "quick_reflex",
       "promptSentence": "Hij heeft de opname gisteren al naar zijn kanaal ___.",
-      "options": ["geüpload", "geupload", "geüploadet", "geuploaded"],
+      "options": [
+        "geüpload",
+        "geupload",
+        "geüploadet",
+        "geuploaded"
+      ],
       "expectedAnswer": "geüpload",
       "caseSensitive": false,
       "explanation": "Trema op de u na 'ge-' (klinkerbotsing eu) en stam eindigt al op d -> geüpload.",
@@ -445,7 +490,10 @@
       "ruleId": "sam.aaneen_los",
       "mode": "quick_reflex",
       "promptSentence": "We hebben een serieus ___ aan slaap tijdens de examenperiode.",
-      "options": ["tekort", "te kort"],
+      "options": [
+        "tekort",
+        "te kort"
+      ],
       "expectedAnswer": "tekort",
       "caseSensitive": false,
       "explanation": "Met een lidwoord ('een tekort') is het een zelfstandig naamwoord -> aan elkaar!",
@@ -456,7 +504,10 @@
       "ruleId": "sam.aaneen_los",
       "mode": "quick_reflex",
       "promptSentence": "Je brengt echt ___ tijd door met korte filmpjes scrollen.",
-      "options": ["te veel", "teveel"],
+      "options": [
+        "te veel",
+        "teveel"
+      ],
       "expectedAnswer": "te veel",
       "caseSensitive": false,
       "explanation": "Hier betekent het 'meer dan genoeg' (geen zelfstandig naamwoord met 'een') -> los: te veel.",
@@ -479,7 +530,10 @@
       "ruleId": "sam.aaneen_los",
       "mode": "quick_reflex",
       "promptSentence": "Ik heb mijn taak niet perfect gemaakt, maar ik heb het ___ geprobeerd.",
-      "options": ["tenminste", "ten minste"],
+      "options": [
+        "tenminste",
+        "ten minste"
+      ],
       "expectedAnswer": "tenminste",
       "caseSensitive": false,
       "explanation": "'Tenminste' (aan elkaar) betekent 'althans / op zijn minst in elk geval'. 'Ten minste' (los) = minimaal (bij aantallen).",
@@ -502,7 +556,10 @@
       "ruleId": "sam.tussen_n",
       "mode": "quick_reflex",
       "promptSentence": "Na weken regen genoten we eindelijk van de ___.",
-      "options": ["zonneschijn", "zonnenschijn"],
+      "options": [
+        "zonneschijn",
+        "zonnenschijn"
+      ],
       "expectedAnswer": "zonneschijn",
       "caseSensitive": false,
       "explanation": "Er is maar één zon (uniek in zijn soort) -> geen tussen-n: zonneschijn.",
@@ -513,7 +570,10 @@
       "ruleId": "sam.tussen_n",
       "mode": "quick_reflex",
       "promptSentence": "Die laatste aflevering van de serie was echt ___.",
-      "options": ["beregoed", "berengoed"],
+      "options": [
+        "beregoed",
+        "berengoed"
+      ],
       "expectedAnswer": "beregoed",
       "caseSensitive": false,
       "explanation": "'Bere-' is hier een versterkend voorvoegsel ('heel erg goed'), geen echt dier -> geen tussen-n: beregoed.",
@@ -548,7 +608,10 @@
       "ruleId": "sam.tussen_s",
       "mode": "quick_reflex",
       "promptSentence": "De ___ gaf het fluitsignaal zodat de trein naar Brussel kon vertrekken.",
-      "options": ["stationschef", "stationchef"],
+      "options": [
+        "stationschef",
+        "stationchef"
+      ],
       "expectedAnswer": "stationschef",
       "caseSensitive": false,
       "explanation": "Je hoort een duidelijke s-klank tussen 'station' en 'chef' -> stationschef.",
@@ -571,7 +634,11 @@
       "ruleId": "tekens.koppelteken",
       "mode": "quick_reflex",
       "promptSentence": "Print het verslag uit op standaard ___.",
-      "options": ["A4-formaat", "A4 formaat", "A4formaat"],
+      "options": [
+        "A4-formaat",
+        "A4 formaat",
+        "A4formaat"
+      ],
       "expectedAnswer": "A4-formaat",
       "caseSensitive": true,
       "explanation": "Na een combinatie van letters/cijfers of afkorting zet je in een samenstelling een koppelteken: A4-formaat.",
@@ -618,7 +685,11 @@
       "ruleId": "tekens.trema",
       "mode": "quick_reflex",
       "promptSentence": "Onder de microscoop zagen we tijdens biologie duizenden ___.",
-      "options": ["bacteriën", "bacterien", "bacterie-en"],
+      "options": [
+        "bacteriën",
+        "bacterien",
+        "bacterie-en"
+      ],
       "expectedAnswer": "bacteriën",
       "caseSensitive": false,
       "explanation": "Klinkerbotsing in een meervoud (geen samenstelling) -> trema op de e: bacteriën.",
@@ -641,7 +712,11 @@
       "ruleId": "tekens.apostrof",
       "mode": "quick_reflex",
       "promptSentence": "In die loods stonden twintig dure ___ klaar voor de race.",
-      "options": ["auto's", "autos", "autoos"],
+      "options": [
+        "auto's",
+        "autos",
+        "autoos"
+      ],
       "expectedAnswer": "auto's",
       "caseSensitive": false,
       "explanation": "Na een enkele lange klinker (a, i, o, u, y) krijgt het meervoud op -s een apostrof: auto's.",
@@ -652,7 +727,11 @@
       "ruleId": "tekens.apostrof",
       "mode": "quick_reflex",
       "promptSentence": "Op de Grote Markt zaten alle ___ stampvol in de zon.",
-      "options": ["cafés", "café's", "cafees"],
+      "options": [
+        "cafés",
+        "café's",
+        "cafees"
+      ],
       "expectedAnswer": "cafés",
       "caseSensitive": false,
       "explanation": "De 'é' heeft al een accent aigu -> dus GEEN apostrof in het meervoud: cafés.",
@@ -749,7 +828,10 @@
       "ruleId": "hoofd.letters",
       "mode": "quick_reflex",
       "promptSentence": "Tijdens geschiedenis bestuderen we dit trimester de ___.",
-      "options": ["middeleeuwen", "Middeleeuwen"],
+      "options": [
+        "middeleeuwen",
+        "Middeleeuwen"
+      ],
       "expectedAnswer": "middeleeuwen",
       "caseSensitive": true,
       "explanation": "Historische tijdperken zoals 'de middeleeuwen' en 'de oudheid' schrijf je met een kleine letter!",
@@ -760,7 +842,10 @@
       "ruleId": "hoofd.letters",
       "mode": "quick_reflex",
       "promptSentence": "Voor ons examen ___ moeten we een betoog schrijven zonder dt-fouten.",
-      "options": ["Nederlands", "nederlands"],
+      "options": [
+        "Nederlands",
+        "nederlands"
+      ],
       "expectedAnswer": "Nederlands",
       "caseSensitive": true,
       "explanation": "Talen (Nederlands, Frans, Engels) krijgen in het Nederlands altijd een hoofdletter.",
@@ -899,6 +984,1646 @@
           "correctToken": "beregoed",
           "ruleId": "sam.tussen_n",
           "explanation": "Versterkend eerste deel ('heel goed') krijgt geen tussen-n -> beregoed."
+        }
+      ]
+    },
+    {
+      "id": "ex_gch_07",
+      "ruleId": "basis.g_ch",
+      "mode": "typing",
+      "promptSentence": "Na die lange fietstocht voelde hij ___ helemaal uitgeput.",
+      "clue": "Kies en typ de juiste spelling: zich / zig",
+      "expectedAnswer": "zich",
+      "caseSensitive": false,
+      "commonMistake": "zig",
+      "explanation": "'Zich' schrijf je altijd met 'ch', net zoals 'toch' en 'lachen'.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_gch_08",
+      "ruleId": "basis.g_ch",
+      "mode": "quick_reflex",
+      "promptSentence": "Vergeet niet het ___ uit te doen wanneer je als laatste het lokaal verlaat.",
+      "options": [
+        "ligt",
+        "licht"
+      ],
+      "expectedAnswer": "licht",
+      "caseSensitive": false,
+      "explanation": "'Het licht' (lamp / helderheid) schrijf je met 'ch'. 'Ligt' met 'g' komt van het werkwoord 'liggen'.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_gch_09",
+      "ruleId": "basis.g_ch",
+      "mode": "mini_dictee",
+      "spokenSentence": "Ik kreeg gisteren een kort bericht van de trainer over de opstelling.",
+      "promptSentence": "Ik kreeg gisteren een kort ___ van de trainer over de opstelling.",
+      "clue": "Luister & typ (g of ch?)",
+      "expectedAnswer": "bericht",
+      "caseSensitive": false,
+      "commonMistake": "berigt",
+      "explanation": "Na een korte klinker voor een 't' schrijf je meestal 'ch': bericht.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_gch_10",
+      "ruleId": "basis.g_ch",
+      "mode": "quick_reflex",
+      "promptSentence": "Ik heb ___ vijf minuten nodig om mijn presentatie af te werken.",
+      "options": [
+        "nog",
+        "noch"
+      ],
+      "expectedAnswer": "nog",
+      "caseSensitive": false,
+      "explanation": "'Nog' met 'g' betekent 'steeds / extra'. 'Noch' met 'ch' gebruik je enkel bij een dubbele ontkenning ('noch ... noch').",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_eij_04",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "typing",
+      "promptSentence": "Zijn knie had fel te ___ onder die zware valpartij op het ijs.",
+      "clue": "Synoniem voor 'pijn hebben / afzien' (ei of ij?)",
+      "expectedAnswer": "lijden",
+      "caseSensitive": false,
+      "commonMistake": "leiden",
+      "explanation": "'Lijden' (ij) betekent pijn of schade hebben. 'Leiden' (ei) betekent aanvoeren.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_eij_05",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "quick_reflex",
+      "promptSentence": "Ik vind de minimalistische ___ van die nieuwe sneakers echt geslaagd.",
+      "options": [
+        "steil",
+        "stijl"
+      ],
+      "expectedAnswer": "stijl",
+      "caseSensitive": false,
+      "explanation": "'Stijl' (ij) = mode, vormgeving of manier. 'Steil' (ei) = schuin omhoog.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_eij_06",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "typing",
+      "promptSentence": "De boogschutter raakte met zijn laatste ___ precies het midden van de roos.",
+      "clue": "Synoniem voor 'projectiel van een boog' (ei of ij?)",
+      "expectedAnswer": "pijl",
+      "caseSensitive": false,
+      "commonMistake": "peil",
+      "explanation": "Een 'pijl' (ij) schiet je af of wijst een richting aan. 'Peil' (ei) betekent niveau.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_eij_07",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "quick_reflex",
+      "promptSentence": "Voor echte sushi gebruiken ze vaak superverse ___ vis.",
+      "options": [
+        "rauwe",
+        "rouwe"
+      ],
+      "expectedAnswer": "rauwe",
+      "caseSensitive": false,
+      "explanation": "'Rauw' (au) betekent ongekookt. 'Rouw' (ou) betekent verdriet na een overlijden.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_eij_08",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "quick_reflex",
+      "promptSentence": "De hele club was in ___ na het overlijden van hun legendarische trainer.",
+      "options": [
+        "rauw",
+        "rouw"
+      ],
+      "expectedAnswer": "rouw",
+      "caseSensitive": false,
+      "explanation": "'Rouw' (ou) = verdriet om iemand die gestorven is. 'Rauw' (au) = ongekookt.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_eij_09",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "quick_reflex",
+      "promptSentence": "Deze zomer gaan we met een Interrail-pas door Europa ___.",
+      "options": [
+        "reizen",
+        "rijzen"
+      ],
+      "expectedAnswer": "reizen",
+      "caseSensitive": false,
+      "explanation": "'Reizen' (ei) = op reis gaan. 'Rijzen' (ij) = omhoogkomen (zoals brooddeeg).",
+      "topicTag": "Reizen"
+    },
+    {
+      "id": "ex_eij_10",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "mini_dictee",
+      "spokenSentence": "Door de dichte mist konden de piloten de chicane nauwelijks zien.",
+      "promptSentence": "Door de dichte mist konden de piloten de chicane ___ zien.",
+      "clue": "Luister & typ (au of ou?)",
+      "expectedAnswer": "nauwelijks",
+      "caseSensitive": false,
+      "commonMistake": "nouwelijks",
+      "explanation": "'Nauwelijks' schrijf je altijd met 'au' (net zoals 'nauw').",
+      "topicTag": "F1"
+    },
+    {
+      "id": "ex_verl_03",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "quick_reflex",
+      "promptSentence": "Hij sloeg de tennisbal zo ___ dat niemand hem nog kon halen.",
+      "options": [
+        "hard",
+        "hart"
+      ],
+      "expectedAnswer": "hard",
+      "caseSensitive": false,
+      "explanation": "Verleng 'hard': een harde bal -> dus met een 'd'. ('Hart' = het orgaan, harten).",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_verl_04",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "typing",
+      "promptSentence": "Hij schudde ongelovig zijn ___ toen de bal op de paal uiteenspatte.",
+      "clue": "Pas aan: enkelvoud van 'hoofden' (d of t?)",
+      "expectedAnswer": "hoofd",
+      "caseSensitive": false,
+      "commonMistake": "hooft",
+      "explanation": "Verlengen: hoofden -> dus 'hoofd' met een 'd'.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_verl_05",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "mini_dictee",
+      "spokenSentence": "Niemand in de klas wist het juiste antwoord op die strikvraag.",
+      "promptSentence": "Niemand in de klas wist het juiste ___ op die strikvraag.",
+      "clue": "Luister & typ (verlengingsregel d/t!)",
+      "expectedAnswer": "antwoord",
+      "caseSensitive": false,
+      "commonMistake": "antwoort",
+      "explanation": "Verlengen: antwoorden -> dus 'antwoord' met een 'd'.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_verl_06",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "quick_reflex",
+      "promptSentence": "In de zomer spelen we in Oostende urenlang volleybal op het ___.",
+      "options": [
+        "strand",
+        "strant"
+      ],
+      "expectedAnswer": "strand",
+      "caseSensitive": false,
+      "explanation": "Verlengen: stranden -> dus 'strand' met een 'd'.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_verl_07",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "typing",
+      "promptSentence": "Na het laatste examen organiseerde de leerlingenraad een groot ___.",
+      "clue": "Pas aan: enkelvoud van 'feesten' (d of t?)",
+      "expectedAnswer": "feest",
+      "caseSensitive": false,
+      "commonMistake": "feesd",
+      "explanation": "Verlengen: feesten -> je hoort een 't', dus 'feest'.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_verl_08",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "quick_reflex",
+      "promptSentence": "België pakte op de Olympische Spelen opnieuw ___ op de meerkamp.",
+      "options": [
+        "goud",
+        "gout"
+      ],
+      "expectedAnswer": "goud",
+      "caseSensitive": false,
+      "explanation": "Verlengen: gouden medaille -> dus 'goud' met een 'd'.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_verl_09",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "typing",
+      "promptSentence": "Tegen het ___ van de livestream keken er nog honderdduizend mensen.",
+      "clue": "Pas aan: verkorte vorm van 'einde' (d of t?)",
+      "expectedAnswer": "eind",
+      "caseSensitive": false,
+      "commonMistake": "eint",
+      "explanation": "Verlengen: einden / einde -> dus 'eind' met een 'd'.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_verl_10",
+      "ruleId": "basis.verlengingsregel",
+      "mode": "mini_dictee",
+      "spokenSentence": "Het was best vreemd dat de wifi net tijdens het examen uitviel.",
+      "promptSentence": "Het was best ___ dat de wifi net tijdens het examen uitviel.",
+      "clue": "Luister & typ (verlengingsregel d/t!)",
+      "expectedAnswer": "vreemd",
+      "caseSensitive": false,
+      "commonMistake": "vreemt",
+      "explanation": "Verlengen: een vreemde situatie -> dus 'vreemd' met een 'd'.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_lg_03",
+      "ruleId": "basis.lettergrepen",
+      "mode": "quick_reflex",
+      "promptSentence": "In het park in Gent waaiden tijdens de storm drie oude ___ om.",
+      "options": [
+        "bomen",
+        "bommen"
+      ],
+      "expectedAnswer": "bomen",
+      "caseSensitive": false,
+      "explanation": "Bo-men: lange klinker 'oo' aan het einde van een open lettergreep -> één 'o' en één 'm'.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_lg_04",
+      "ruleId": "basis.lettergrepen",
+      "mode": "quick_reflex",
+      "promptSentence": "Tijdens fysica bestuderen we de drie bewegings___ van Newton.",
+      "options": [
+        "weten",
+        "wetten"
+      ],
+      "expectedAnswer": "wetten",
+      "caseSensitive": false,
+      "explanation": "Wet-ten: korte klinker 'e' -> dubbele medeklinker 'tt'.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_lg_05",
+      "ruleId": "basis.lettergrepen",
+      "mode": "typing",
+      "promptSentence": "Die podcast over artificiële intelligentie is verrassend ___.",
+      "clue": "Synoniem voor 'boeiend' (begint met 'in-', let op r en s!)",
+      "expectedAnswer": "interessant",
+      "caseSensitive": false,
+      "commonMistake": "interressant",
+      "explanation": "In-te-res-sant: één 'r' en een dubbele 's' na de korte 'e'.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_lg_06",
+      "ruleId": "basis.lettergrepen",
+      "mode": "typing",
+      "promptSentence": "Die skireis met de hele klas blijft een geweldige ___.",
+      "clue": "Synoniem voor 'gedachte aan vroeger' (begint met 'he-', let op r en n!)",
+      "expectedAnswer": "herinnering",
+      "caseSensitive": false,
+      "commonMistake": "herrinnering",
+      "explanation": "He-rin-ne-ring: één 'r', twee 'n'en en weer één 'r'.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_lg_07",
+      "ruleId": "basis.lettergrepen",
+      "mode": "typing",
+      "promptSentence": "We hebben vijf ___ strategieën getest voor die eindbaas.",
+      "clue": "Pas aan: bijvoeglijk naamwoord bij 'verschil' (let op de l!)",
+      "expectedAnswer": "verschillende",
+      "caseSensitive": false,
+      "commonMistake": "verschilende",
+      "explanation": "Ver-schil-len-de: korte klinker 'i' -> dubbele 'l'.",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_lg_08",
+      "ruleId": "basis.lettergrepen",
+      "mode": "quick_reflex",
+      "promptSentence": "De nieuwe Formule 1-wagen was ___ snel op de rechte stukken.",
+      "options": [
+        "verassend",
+        "verrassend"
+      ],
+      "expectedAnswer": "verrassend",
+      "caseSensitive": false,
+      "explanation": "Ver-ras-send: twee r'en en twee s'en ('verassen' met één r betekent cremeren!).",
+      "topicTag": "F1"
+    },
+    {
+      "id": "ex_lg_09",
+      "ruleId": "basis.lettergrepen",
+      "mode": "typing",
+      "promptSentence": "Een scholier besteedt ___ meer tijd aan korte clips dan aan lange films.",
+      "clue": "Synoniem voor 'doorsnee' (begint met 'ge-', let op d en l!)",
+      "expectedAnswer": "gemiddeld",
+      "caseSensitive": false,
+      "commonMistake": "gemideld",
+      "explanation": "Ge-mid-deld: dubbele 'd' na de korte 'i' en één 'l'.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_lg_10",
+      "ruleId": "basis.lettergrepen",
+      "mode": "mini_dictee",
+      "spokenSentence": "Jonge programmeurs ontwikkelen vandaag al eigen apps op hun laptop.",
+      "promptSentence": "Jonge programmeurs ___ vandaag al eigen apps op hun laptop.",
+      "clue": "Luister & typ (let op de k en l!)",
+      "expectedAnswer": "ontwikkelen",
+      "caseSensitive": false,
+      "commonMistake": "ontwikelen",
+      "explanation": "Ont-wik-ke-len: dubbele 'k' na de korte 'i', maar slechts één 'l'.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_tt_05",
+      "ruleId": "ww.tt_inversie",
+      "mode": "quick_reflex",
+      "promptSentence": "___ jij ook zo van spannende escape rooms?",
+      "options": [
+        "Houd",
+        "Houdt"
+      ],
+      "expectedAnswer": "Houd",
+      "caseSensitive": false,
+      "explanation": "'Jij' staat achter de persoonsvorm (inversie) -> stam zonder t: Houd jij.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_tt_06",
+      "ruleId": "ww.tt_inversie",
+      "mode": "typing",
+      "promptSentence": "Onze coach ___ na elke match een korte videobespreking.",
+      "clue": "Vervoeg 'houden' (tegenwoordige tijd)",
+      "expectedAnswer": "houdt",
+      "caseSensitive": false,
+      "commonMistake": "houd",
+      "explanation": "Onderwerp is 'onze coach' (hij) -> stam houd + t = houdt.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_tt_07",
+      "ruleId": "ww.tt_inversie",
+      "mode": "typing",
+      "promptSentence": "Die nieuwe studieapp ___ een handig overzicht van al je taken.",
+      "clue": "Vervoeg 'bieden' (tegenwoordige tijd)",
+      "expectedAnswer": "biedt",
+      "caseSensitive": false,
+      "commonMistake": "bied",
+      "explanation": "Onderwerp is 'die nieuwe studieapp' (het/zij) -> stam bied + t = biedt.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_tt_08",
+      "ruleId": "ww.tt_inversie",
+      "mode": "quick_reflex",
+      "promptSentence": "___ je dat groepswerk vanavond nog door naar de leerkracht?",
+      "options": [
+        "Verzend",
+        "Verzendt"
+      ],
+      "expectedAnswer": "Verzend",
+      "caseSensitive": false,
+      "explanation": "'Je' is hier het onderwerp achter de persoonsvorm (inversie) -> geen -t: Verzend je.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_tt_09",
+      "ruleId": "ww.tt_inversie",
+      "mode": "typing",
+      "promptSentence": "Waarom ___ je beste vriend die serie eigenlijk zo fantastisch?",
+      "clue": "Vervoeg 'vinden' (tegenwoordige tijd — let op het onderwerp!)",
+      "expectedAnswer": "vindt",
+      "caseSensitive": false,
+      "commonMistake": "vind",
+      "explanation": "Let op! 'Je' is hier bezittelijk: het onderwerp is 'je beste vriend' (hij) -> stam vind + t = vindt.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_tt_10",
+      "ruleId": "ww.tt_inversie",
+      "mode": "mini_dictee",
+      "spokenSentence": "Met deze snellader laadt mijn gsm in twintig minuten weer helemaal op.",
+      "promptSentence": "Met deze snellader ___ mijn gsm in twintig minuten weer helemaal op.",
+      "clue": "Luister & vervoeg 'laden' (tegenwoordige tijd)",
+      "expectedAnswer": "laadt",
+      "caseSensitive": false,
+      "commonMistake": "laad",
+      "explanation": "Onderwerp is 'mijn gsm' (hij) -> stam laad + t = laadt.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_kof_05",
+      "ruleId": "ww.kofschip_vt_vd",
+      "mode": "typing",
+      "promptSentence": "De plotse comeback van de underdog ___ elke kijker in het stadion.",
+      "clue": "Vervoeg 'verbazen' (verleden tijd)",
+      "expectedAnswer": "verbaasde",
+      "caseSensitive": false,
+      "commonMistake": "verbaaste",
+      "explanation": "Infinitief min -en = verbaz. De 'z' zit NIET in 't kofschip-x -> verbaasde.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_kof_06",
+      "ruleId": "ww.kofschip_vt_vd",
+      "mode": "quick_reflex",
+      "promptSentence": "Eerst ___ niemand dat hij de hele marathon onder de drie uur zou lopen.",
+      "options": [
+        "geloofde",
+        "geloofte"
+      ],
+      "expectedAnswer": "geloofde",
+      "caseSensitive": false,
+      "explanation": "Infinitief min -en = gelov. De 'v' zit NIET in 't kofschip-x -> geloofde.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_kof_07",
+      "ruleId": "ww.kofschip_vt_vd",
+      "mode": "typing",
+      "promptSentence": "Hij heeft gisteren een nieuwe recordvideo op zijn kanaal ___.",
+      "clue": "Vervoeg 'plaatsen' (voltooid deelwoord)",
+      "expectedAnswer": "geplaatst",
+      "caseSensitive": false,
+      "commonMistake": "geplaatsd",
+      "explanation": "Infinitief min -en = plaats. De 's' zit in 't kofschip-x -> geplaatst.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_kof_08",
+      "ruleId": "ww.kofschip_vt_vd",
+      "mode": "quick_reflex",
+      "promptSentence": "De filmploeg heeft voor die documentaire de hele wereld rond___.",
+      "options": [
+        "gereisd",
+        "gereist"
+      ],
+      "expectedAnswer": "gereisd",
+      "caseSensitive": false,
+      "explanation": "Infinitief min -en = reiz. De 'z' zit NIET in 't kofschip-x -> gereisd.",
+      "topicTag": "Reizen"
+    },
+    {
+      "id": "ex_kof_09",
+      "ruleId": "ww.kofschip_vt_vd",
+      "mode": "typing",
+      "promptSentence": "Vorig weekend ___ hij zijn hele slaapkamer donkerblauw.",
+      "clue": "Vervoeg 'verven' (verleden tijd)",
+      "expectedAnswer": "verfde",
+      "caseSensitive": false,
+      "commonMistake": "verfte",
+      "explanation": "Infinitief min -en = verv. De 'v' zit NIET in 't kofschip-x -> verfde.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_kof_10",
+      "ruleId": "ww.kofschip_vt_vd",
+      "mode": "mini_dictee",
+      "spokenSentence": "De organisator had iedereen vooraf gewaarschuwd voor het steile parcours.",
+      "promptSentence": "De organisator had iedereen vooraf ___ voor het steile parcours.",
+      "clue": "Luister & vervoeg 'waarschuwen' (voltooid deelwoord)",
+      "expectedAnswer": "gewaarschuwd",
+      "caseSensitive": false,
+      "commonMistake": "gewaarschuwt",
+      "explanation": "Infinitief min -en = waarschuw. De 'w' zit niet in 't kofschip-x -> gewaarschuwd.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_dd_05",
+      "ruleId": "ww.dubbel_dd_tt",
+      "mode": "typing",
+      "promptSentence": "De doelman ___ in de laatste seconde een onmogelijke kopbal.",
+      "clue": "Vervoeg 'redden' (verleden tijd)",
+      "expectedAnswer": "redde",
+      "caseSensitive": false,
+      "commonMistake": "rede",
+      "explanation": "Verleden tijd van 'redden': stam red + de = redde (dubbele d).",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_dd_06",
+      "ruleId": "ww.dubbel_dd_tt",
+      "mode": "typing",
+      "promptSentence": "Niemand ___ dat het kleine team de grote finale zou winnen.",
+      "clue": "Vervoeg 'verwachten' (verleden tijd)",
+      "expectedAnswer": "verwachtte",
+      "caseSensitive": false,
+      "commonMistake": "verwachte",
+      "explanation": "Verleden tijd van 'verwachten': stam verwacht + te = verwachtte (dubbele t).",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_dd_07",
+      "ruleId": "ww.dubbel_dd_tt",
+      "mode": "quick_reflex",
+      "promptSentence": "Hij ___ bijna zijn vingers toen hij de hete schotel zonder ovenwant vastnam.",
+      "options": [
+        "verbrande",
+        "verbrandde"
+      ],
+      "expectedAnswer": "verbrandde",
+      "caseSensitive": false,
+      "explanation": "Persoonsvorm in de verleden tijd: stam verbrand + de = verbrandde.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_dd_08",
+      "ruleId": "ww.dubbel_dd_tt",
+      "mode": "typing",
+      "promptSentence": "De presentator ___ in de aftiteling alle vrijwilligers bij naam.",
+      "clue": "Vervoeg 'vermelden' (verleden tijd)",
+      "expectedAnswer": "vermeldde",
+      "caseSensitive": false,
+      "commonMistake": "vermelde",
+      "explanation": "Verleden tijd van 'vermelden': stam vermeld + de = vermeldde (dubbele d).",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_dd_09",
+      "ruleId": "ww.dubbel_dd_tt",
+      "mode": "quick_reflex",
+      "promptSentence": "Tijdens het plotse onweer ___ iedereen razendsnel naar binnen.",
+      "options": [
+        "vluchte",
+        "vluchtte"
+      ],
+      "expectedAnswer": "vluchtte",
+      "caseSensitive": false,
+      "explanation": "Verleden tijd van 'vluchten': stam vlucht + te = vluchtte (dubbele t).",
+      "topicTag": "Natuur"
+    },
+    {
+      "id": "ex_dd_10",
+      "ruleId": "ww.dubbel_dd_tt",
+      "mode": "mini_dictee",
+      "spokenSentence": "De gids begeleidde onze klas door de grotten van Han.",
+      "promptSentence": "De gids ___ onze klas door de grotten van Han.",
+      "clue": "Luister & vervoeg 'begeleiden' (verleden tijd)",
+      "expectedAnswer": "begeleidde",
+      "caseSensitive": false,
+      "commonMistake": "begeleide",
+      "explanation": "Verleden tijd van 'begeleiden': stam begeleid + de = begeleidde.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_geb_03",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "quick_reflex",
+      "promptSentence": "De ontwikkelaar had een enorme update voor het weekend ___.",
+      "options": [
+        "belooft",
+        "beloofd"
+      ],
+      "expectedAnswer": "beloofd",
+      "caseSensitive": false,
+      "explanation": "Er staat een hulpwerkwoord ('had') -> voltooid deelwoord: beloofd (beloven -> belov -> d).",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_geb_04",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "typing",
+      "promptSentence": "Die nieuwe trailer ___ een ongelooflijk spannend seizoen.",
+      "clue": "Vervoeg 'beloven' (tegenwoordige tijd)",
+      "expectedAnswer": "belooft",
+      "caseSensitive": false,
+      "commonMistake": "beloofd",
+      "explanation": "Geen hulpwerkwoord -> persoonsvorm tegenwoordige tijd: stam beloof + t = belooft.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_geb_05",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "quick_reflex",
+      "promptSentence": "Het weer aan de Belgische kust ___ soms binnen tien minuten.",
+      "options": [
+        "verandert",
+        "veranderd"
+      ],
+      "expectedAnswer": "verandert",
+      "caseSensitive": false,
+      "explanation": "Persoonsvorm in de tegenwoordige tijd (geen hulpwerkwoord) -> stam verander + t = verandert.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_geb_06",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "typing",
+      "promptSentence": "Door die nieuwe spelregel is de hele tactiek volledig ___.",
+      "clue": "Vervoeg 'veranderen' (voltooid deelwoord)",
+      "expectedAnswer": "veranderd",
+      "caseSensitive": false,
+      "commonMistake": "verandert",
+      "explanation": "Hulpwerkwoord 'is' -> voltooid deelwoord: veranderd (r zit niet in 't kofschip).",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_geb_07",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "quick_reflex",
+      "promptSentence": "Als je elke dag vijf minuten oefent, ___ je spelling opvallend snel.",
+      "options": [
+        "verbetert",
+        "verbeterd"
+      ],
+      "expectedAnswer": "verbetert",
+      "caseSensitive": false,
+      "explanation": "Geen hulpwerkwoord -> persoonsvorm tegenwoordige tijd: stam verbeter + t = verbetert.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_geb_08",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "typing",
+      "promptSentence": "Zijn snelste rondetijd werd tijdens de derde sessie opnieuw ___.",
+      "clue": "Vervoeg 'verbeteren' (voltooid deelwoord)",
+      "expectedAnswer": "verbeterd",
+      "caseSensitive": false,
+      "commonMistake": "verbetert",
+      "explanation": "Hulpwerkwoord 'werd' -> voltooid deelwoord: verbeterd.",
+      "topicTag": "F1"
+    },
+    {
+      "id": "ex_geb_09",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "quick_reflex",
+      "promptSentence": "Hij ___ dat hij dat moeilijke level met één hand heeft uitgespeeld.",
+      "options": [
+        "beweert",
+        "beweerd"
+      ],
+      "expectedAnswer": "beweert",
+      "caseSensitive": false,
+      "explanation": "Geen hulpwerkwoord bij 'beweert' -> persoonsvorm tegenwoordige tijd (stam beweer + t).",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_geb_10",
+      "ruleId": "ww.gebeurt_gebeurd",
+      "mode": "mini_dictee",
+      "spokenSentence": "Mijn gsm heeft mij op tijd aan de deadline voor Nederlands herinnerd.",
+      "promptSentence": "Mijn gsm heeft mij op tijd aan de deadline voor Nederlands ___.",
+      "clue": "Luister & vervoeg 'herinneren' (voltooid deelwoord)",
+      "expectedAnswer": "herinnerd",
+      "caseSensitive": false,
+      "commonMistake": "herinnert",
+      "explanation": "Hulpwerkwoord 'heeft' -> voltooid deelwoord: herinnerd.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_bvd_05",
+      "ruleId": "ww.bijvoeglijk_vd",
+      "mode": "quick_reflex",
+      "promptSentence": "Alle ___ vragen werden meteen groen gemarkeerd op het scherm.",
+      "options": [
+        "beantwoorde",
+        "beantwoordde"
+      ],
+      "expectedAnswer": "beantwoorde",
+      "caseSensitive": false,
+      "explanation": "Bijvoeglijk gebruikt voltooid deelwoord -> zo kort mogelijk: beantwoord + e = beantwoorde.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_bvd_06",
+      "ruleId": "ww.bijvoeglijk_vd",
+      "mode": "typing",
+      "promptSentence": "De snel ___ geruchten over een nieuw spel bleken achteraf verzonnen.",
+      "clue": "Pas aan: 'verspreiden' (bijvoeglijk gebruikt voltooid deelwoord)",
+      "expectedAnswer": "verspreide",
+      "caseSensitive": false,
+      "commonMistake": "verspreidde",
+      "explanation": "Bijvoeglijk gebruikt voltooid deelwoord: zo kort mogelijk -> verspreid + e = verspreide.",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_bvd_07",
+      "ruleId": "ww.bijvoeglijk_vd",
+      "mode": "quick_reflex",
+      "promptSentence": "Die veel ___ eindbaas kostte me gisteren bijna twee uur.",
+      "options": [
+        "gehate",
+        "gehatte",
+        "gehaatte"
+      ],
+      "expectedAnswer": "gehate",
+      "caseSensitive": false,
+      "explanation": "Bijvoeglijk gebruikt voltooid deelwoord van 'haten' (gehaat + e): open lettergreep -> gehate (één a, één t).",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_bvd_08",
+      "ruleId": "ww.bijvoeglijk_vd",
+      "mode": "typing",
+      "promptSentence": "Het ___ bedrag voor het goede doel ging rechtstreeks naar het dierenasiel.",
+      "clue": "Pas aan: 'storten' (bijvoeglijk gebruikt voltooid deelwoord)",
+      "expectedAnswer": "gestorte",
+      "caseSensitive": false,
+      "commonMistake": "gestortte",
+      "explanation": "Bijvoeglijk gebruikt voltooid deelwoord: zo kort mogelijk -> gestort + e = gestorte (één t).",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_bvd_09",
+      "ruleId": "ww.bijvoeglijk_vd",
+      "mode": "quick_reflex",
+      "promptSentence": "De stijlvol ___ juryleden gaven elke presentatie punten.",
+      "options": [
+        "geklede",
+        "gekleedde",
+        "gekleede"
+      ],
+      "expectedAnswer": "geklede",
+      "caseSensitive": false,
+      "explanation": "Bijvoeglijk gebruikt voltooid deelwoord van 'kleden' (gekleed + e): open lettergreep -> geklede.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_eng_07",
+      "ruleId": "ww.engelse_leenww",
+      "mode": "typing",
+      "promptSentence": "Heb je voor vertrek nog ___ of je oplader in je rugzak zit?",
+      "clue": "Vervoeg 'checken' (voltooid deelwoord)",
+      "expectedAnswer": "gecheckt",
+      "caseSensitive": false,
+      "commonMistake": "gechecked",
+      "explanation": "De stam eindigt op een k-klank ('t kofschip) -> gecheckt (met t, niet -ed).",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_eng_08",
+      "ruleId": "ww.engelse_leenww",
+      "mode": "quick_reflex",
+      "promptSentence": "Ik heb mijn ploegmaat net ___ dat de training een halfuur later begint.",
+      "options": [
+        "geappt",
+        "geapped",
+        "geappd"
+      ],
+      "expectedAnswer": "geappt",
+      "caseSensitive": false,
+      "explanation": "De stam eindigt op een p-klank ('t kofschip) -> geappt.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_eng_09",
+      "ruleId": "ww.engelse_leenww",
+      "mode": "quick_reflex",
+      "promptSentence": "Gelukkig had ik mijn werkstuk net op tijd ___ voor de batterij leeg was.",
+      "options": [
+        "gesaved",
+        "gesavet",
+        "gesave't"
+      ],
+      "expectedAnswer": "gesaved",
+      "caseSensitive": false,
+      "explanation": "In 'saven' hoor je op het einde een stemhebbende v-klank (NIET in 't kofschip) -> gesaved!",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_eng_10",
+      "ruleId": "ww.engelse_leenww",
+      "mode": "typing",
+      "promptSentence": "De hele finale werd live vanuit Antwerpen ___ op YouTube.",
+      "clue": "Vervoeg 'streamen' (voltooid deelwoord)",
+      "expectedAnswer": "gestreamd",
+      "caseSensitive": false,
+      "commonMistake": "gestreamed",
+      "explanation": "De stam eindigt op een m-klank (niet in 't kofschip) -> gestreamd (met d, niet -ed).",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_sam_05",
+      "ruleId": "sam.aaneen_los",
+      "mode": "quick_reflex",
+      "promptSentence": "Mijn laadkabel is net twintig centimeter ___ om tot aan mijn bureau te raken.",
+      "options": [
+        "tekort",
+        "te kort"
+      ],
+      "expectedAnswer": "te kort",
+      "caseSensitive": false,
+      "explanation": "Hier betekent het 'niet lang genoeg' (bijvoeglijk naamwoord, geen 'een tekort') -> los: te kort.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_sam_06",
+      "ruleId": "sam.aaneen_los",
+      "mode": "quick_reflex",
+      "promptSentence": "Een ___ aan energiedrankjes maakt je alleen maar onrustig voor een toets.",
+      "options": [
+        "teveel",
+        "te veel"
+      ],
+      "expectedAnswer": "teveel",
+      "caseSensitive": false,
+      "explanation": "Met het lidwoord 'een' is 'teveel' een zelfstandig naamwoord -> aan elkaar!",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_sam_07",
+      "ruleId": "sam.aaneen_los",
+      "mode": "quick_reflex",
+      "promptSentence": "Je slaapt best ___ acht uur voor een grote wedstrijd.",
+      "options": [
+        "tenminste",
+        "ten minste"
+      ],
+      "expectedAnswer": "ten minste",
+      "caseSensitive": false,
+      "explanation": "'Ten minste' (los) betekent 'minimaal' (bij aantallen/hoeveelheden).",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_sam_08",
+      "ruleId": "sam.aaneen_los",
+      "mode": "typing",
+      "promptSentence": "Met de ___ sta je vanuit Brussel op minder dan anderhalf uur in Parijs.",
+      "clue": "Voeg samen tot één woord: 'hoge' + 'snelheid' + 'trein'",
+      "expectedAnswer": "hogesnelheidstrein",
+      "caseSensitive": false,
+      "commonMistake": "hoge snelheidstrein",
+      "explanation": "Samenstellingen schrijf je in het Nederlands aan elkaar (met tussen-s): hogesnelheidstrein.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_sam_09",
+      "ruleId": "sam.aaneen_los",
+      "mode": "typing",
+      "promptSentence": "Tijdens de kampweek mag een goed gevulde ___ niet ontbreken in de bus.",
+      "clue": "Voeg samen tot één woord: 'eerste' + 'hulp' + 'koffer'",
+      "expectedAnswer": "eerstehulpkoffer",
+      "caseSensitive": false,
+      "commonMistake": "eerste hulp koffer",
+      "explanation": "Ook een samenstelling met een bijvoeglijk naamwoord schrijf je aan elkaar: eerstehulpkoffer.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_sam_10",
+      "ruleId": "sam.aaneen_los",
+      "mode": "typing",
+      "promptSentence": "Een sterke ___ verdeelt zijn krachten slim over alle kilometers.",
+      "clue": "Voeg samen tot één woord: 'lange' + 'afstand' + 'loper'",
+      "expectedAnswer": "langeafstandsloper",
+      "caseSensitive": false,
+      "commonMistake": "lange afstandsloper",
+      "explanation": "In het Nederlands aan elkaar geschreven (met tussen-s): langeafstandsloper.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_tn_05",
+      "ruleId": "sam.tussen_n",
+      "mode": "typing",
+      "promptSentence": "Toen heel het stadion begon mee te zingen, kreeg ik meteen ___.",
+      "clue": "Voeg samen: 'kip' + 'vel'",
+      "expectedAnswer": "kippenvel",
+      "caseSensitive": false,
+      "commonMistake": "kippevel",
+      "explanation": "'Kip' heeft uitsluitend het meervoud 'kippen' -> met tussen-n: kippenvel.",
+      "topicTag": "Muziek"
+    },
+    {
+      "id": "ex_tn_06",
+      "ruleId": "sam.tussen_n",
+      "mode": "quick_reflex",
+      "promptSentence": "Tijdens de avondwandeling glinsterde het meer prachtig in de ___.",
+      "options": [
+        "maneschijn",
+        "manenschijn"
+      ],
+      "expectedAnswer": "maneschijn",
+      "caseSensitive": false,
+      "explanation": "Er is maar één maan (uniek in zijn soort) -> geen tussen-n: maneschijn.",
+      "topicTag": "Natuur"
+    },
+    {
+      "id": "ex_tn_07",
+      "ruleId": "sam.tussen_n",
+      "mode": "typing",
+      "promptSentence": "Op zijn kamer staat een hoge ___ vol strips en manga.",
+      "clue": "Voeg samen: 'boek' + 'kast'",
+      "expectedAnswer": "boekenkast",
+      "caseSensitive": false,
+      "commonMistake": "boekekast",
+      "explanation": "'Boek' heeft enkel het meervoud 'boeken' -> tussen-n: boekenkast.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_tn_08",
+      "ruleId": "sam.tussen_n",
+      "mode": "quick_reflex",
+      "promptSentence": "Bij mijn oma op zondag staat er vaak warme ___ met bruine suiker op tafel.",
+      "options": [
+        "rijstebrij",
+        "rijstenbrij"
+      ],
+      "expectedAnswer": "rijstebrij",
+      "caseSensitive": false,
+      "explanation": "'Rijst' heeft geen meervoud op -en -> dus geen tussen-n: rijstebrij.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_tn_09",
+      "ruleId": "sam.tussen_n",
+      "mode": "quick_reflex",
+      "promptSentence": "De jongste spelers haalden in de kleedkamer weer allerlei ___ uit.",
+      "options": [
+        "apenstreken",
+        "apestreken"
+      ],
+      "expectedAnswer": "apenstreken",
+      "caseSensitive": false,
+      "explanation": "'Aap' heeft uitsluitend het meervoud 'apen' -> met tussen-n: apenstreken.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_ts_03",
+      "ruleId": "sam.tussen_s",
+      "mode": "typing",
+      "promptSentence": "Door samen uren te gamen ontstond er een hechte ___.",
+      "clue": "Voeg samen: 'vriendschap' + 'band'",
+      "expectedAnswer": "vriendschapsband",
+      "caseSensitive": false,
+      "commonMistake": "vriendschapband",
+      "explanation": "Je hoort een s-klank tussen 'vriendschap' en 'band' -> vriendschapsband.",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_ts_04",
+      "ruleId": "sam.tussen_s",
+      "mode": "quick_reflex",
+      "promptSentence": "In economie bespraken we hoe artificiële intelligentie de ___ verandert.",
+      "options": [
+        "arbeidsmarkt",
+        "arbeidmarkt"
+      ],
+      "expectedAnswer": "arbeidsmarkt",
+      "caseSensitive": false,
+      "explanation": "Je hoort een tussen-s na 'arbeid' -> arbeidsmarkt.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_ts_05",
+      "ruleId": "sam.tussen_s",
+      "mode": "typing",
+      "promptSentence": "Het ___ van Leuven opende een gloednieuw skatepark aan de vaart.",
+      "clue": "Voeg samen: 'stad' + 'bestuur'",
+      "expectedAnswer": "stadsbestuur",
+      "caseSensitive": false,
+      "commonMistake": "stadbestuur",
+      "explanation": "Tussen-s na 'stad' (net zoals in stadsplein) -> stadsbestuur.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_ts_06",
+      "ruleId": "sam.tussen_s",
+      "mode": "typing",
+      "promptSentence": "Door de wegenwerken aan de ring is de ___ elke ochtend erg druk.",
+      "clue": "Voeg samen: 'verkeer' + 'situatie'",
+      "expectedAnswer": "verkeerssituatie",
+      "caseSensitive": false,
+      "commonMistake": "verkeersituatie",
+      "explanation": "'Verkeer' krijgt een tussen-s (verkeerslicht), ook als het tweede deel met een s begint -> dubbele s: verkeerssituatie!",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_ts_07",
+      "ruleId": "sam.tussen_s",
+      "mode": "quick_reflex",
+      "promptSentence": "Vroeger zat hij in een kleine ___ vlak bij het kerkplein.",
+      "options": [
+        "dorpsschool",
+        "dorpschool"
+      ],
+      "expectedAnswer": "dorpsschool",
+      "caseSensitive": false,
+      "explanation": "'Dorp' krijgt een tussen-s (dorpsplein) + 'school' -> dubbele s: dorpsschool.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_ts_08",
+      "ruleId": "sam.tussen_s",
+      "mode": "typing",
+      "promptSentence": "Voor zijn zestiende ___ nodigde hij heel zijn voetbalploeg uit.",
+      "clue": "Voeg samen: 'verjaardag' + 'feest'",
+      "expectedAnswer": "verjaardagsfeest",
+      "caseSensitive": false,
+      "commonMistake": "verjaardagfeest",
+      "explanation": "Je hoort een s-klank tussen 'verjaardag' en 'feest' -> verjaardagsfeest.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_ts_09",
+      "ruleId": "sam.tussen_s",
+      "mode": "mini_dictee",
+      "spokenSentence": "Klik altijd meteen je veiligheidsgordel vast zodra je in de wagen stapt.",
+      "promptSentence": "Klik altijd meteen je ___ vast zodra je in de wagen stapt.",
+      "clue": "Luister & typ (let op de tussen-s!)",
+      "expectedAnswer": "veiligheidsgordel",
+      "caseSensitive": false,
+      "commonMistake": "veiligheidgordel",
+      "explanation": "Woorden op -heid krijgen in een samenstelling een tussen-s -> veiligheidsgordel.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_ts_10",
+      "ruleId": "sam.tussen_s",
+      "mode": "quick_reflex",
+      "promptSentence": "België staat wereldwijd bekend om zijn degelijke ___.",
+      "options": [
+        "gezondheidszorg",
+        "gezondheidzorg"
+      ],
+      "expectedAnswer": "gezondheidszorg",
+      "caseSensitive": false,
+      "explanation": "Na '-heid' schrijf je een tussen-s, ook voor een 'z' -> gezondheidszorg.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_kop_04",
+      "ruleId": "tekens.koppelteken",
+      "mode": "typing",
+      "promptSentence": "Welk Vlaams ___ kijk jij het liefst op zondagavond?",
+      "clue": "Voeg samen: 'tv' + 'programma'",
+      "expectedAnswer": "tv-programma",
+      "caseSensitive": false,
+      "commonMistake": "tv programma",
+      "explanation": "Na een afkorting ('tv') zet je in een samenstelling een koppelteken: tv-programma.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_kop_05",
+      "ruleId": "tekens.koppelteken",
+      "mode": "quick_reflex",
+      "promptSentence": "In de serie duikt haar ___ onverwacht op tijdens de finale.",
+      "options": [
+        "ex-vriend",
+        "exvriend",
+        "ex vriend"
+      ],
+      "expectedAnswer": "ex-vriend",
+      "caseSensitive": false,
+      "explanation": "Na voorvoegsels zoals 'ex-', 'oud-' en 'niet-' gebruik je een koppelteken: ex-vriend.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_kop_06",
+      "ruleId": "tekens.koppelteken",
+      "mode": "quick_reflex",
+      "promptSentence": "De fotograaf maakte een straffe reeks portretten in ___.",
+      "options": [
+        "zwart-wit",
+        "zwartwit",
+        "zwart wit"
+      ],
+      "expectedAnswer": "zwart-wit",
+      "caseSensitive": false,
+      "explanation": "Bij gelijkwaardige delen (zwart én wit) zet je een koppelteken: zwart-wit.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_kop_07",
+      "ruleId": "tekens.koppelteken",
+      "mode": "typing",
+      "promptSentence": "Als overtuigde ___ kiest hij op terrasjes altijd een tafel uit de wind.",
+      "clue": "Voeg samen: 'niet' + 'roker'",
+      "expectedAnswer": "niet-roker",
+      "caseSensitive": false,
+      "commonMistake": "niet roker",
+      "explanation": "In samenstellingen met 'niet-' zet je een koppelteken: niet-roker.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_kop_08",
+      "ruleId": "tekens.koppelteken",
+      "mode": "typing",
+      "promptSentence": "Een ___ van onze school kwam vertellen over zijn job als ruimtevaartingenieur.",
+      "clue": "Voeg samen: 'oud' + 'leerling'",
+      "expectedAnswer": "oud-leerling",
+      "caseSensitive": false,
+      "commonMistake": "oud leerling",
+      "explanation": "'Oud-' in de betekenis van 'voormalig' krijgt altijd een koppelteken: oud-leerling.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_kop_09",
+      "ruleId": "tekens.koppelteken",
+      "mode": "typing",
+      "promptSentence": "Door een kapotte microfoon was heel de ___ helaas onbruikbaar.",
+      "clue": "Voeg samen: 'video' + 'opname'",
+      "expectedAnswer": "video-opname",
+      "caseSensitive": false,
+      "commonMistake": "videoopname",
+      "explanation": "Klinkerbotsing (o + o) in een samenstelling -> koppelteken: video-opname.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_kop_10",
+      "ruleId": "tekens.koppelteken",
+      "mode": "quick_reflex",
+      "promptSentence": "Vul je ___ zorgvuldig in zodat je de bevestiging zeker ontvangt.",
+      "options": [
+        "e-mailadres",
+        "emailadres",
+        "e mailadres"
+      ],
+      "expectedAnswer": "e-mailadres",
+      "caseSensitive": false,
+      "explanation": "Na een losse letter in een samenstelling ('e-mail') zet je een koppelteken: e-mailadres.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_tre_05",
+      "ruleId": "tekens.trema",
+      "mode": "typing",
+      "promptSentence": "De aanvoerder moet alle aanvallen via de headset vlot ___.",
+      "clue": "Synoniem voor 'op elkaar afstemmen' (begint met 'co-', met trema)",
+      "expectedAnswer": "coördineren",
+      "caseSensitive": false,
+      "commonMistake": "coordineren",
+      "explanation": "Twee botsende o's binnen één woord -> trema op de tweede o: coördineren.",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_tre_06",
+      "ruleId": "tekens.trema",
+      "mode": "typing",
+      "promptSentence": "Algoritmes op sociale media kunnen je mening ongemerkt ___.",
+      "clue": "Pas aan: werkwoord bij 'invloed' (met 'be-' en trema)",
+      "expectedAnswer": "beïnvloeden",
+      "caseSensitive": false,
+      "commonMistake": "beinvloeden",
+      "explanation": "Zonder trema lees je 'ei' in plaats van 'be-in' -> dus trema op de i: beïnvloeden.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_tre_07",
+      "ruleId": "tekens.trema",
+      "mode": "quick_reflex",
+      "promptSentence": "Tijdens de brainstorm kwamen er tien originele ___ voor de video naar boven.",
+      "options": [
+        "ideeën",
+        "ideeen",
+        "idee-en"
+      ],
+      "expectedAnswer": "ideeën",
+      "caseSensitive": false,
+      "explanation": "Klinkerbotsing in een meervoud (geen samenstelling) -> trema op de derde e: ideeën.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_tre_08",
+      "ruleId": "tekens.trema",
+      "mode": "quick_reflex",
+      "promptSentence": "Op de heuvel boven de vallei bezochten we een middeleeuwse ___.",
+      "options": [
+        "ruïne",
+        "ruine",
+        "ru-ine"
+      ],
+      "expectedAnswer": "ruïne",
+      "caseSensitive": false,
+      "explanation": "Anders lees je 'ui' -> trema op de i om de lettergrepen te scheiden: ru-ï-ne.",
+      "topicTag": "Reizen"
+    },
+    {
+      "id": "ex_tre_09",
+      "ruleId": "tekens.trema",
+      "mode": "typing",
+      "promptSentence": "De ___ uitslag van de wedstrijd wordt om zes uur bekendgemaakt.",
+      "clue": "Pas aan: bijvoeglijk naamwoord van 'officieel' (met trema)",
+      "expectedAnswer": "officiële",
+      "caseSensitive": false,
+      "commonMistake": "officiele",
+      "explanation": "Bij verbogen vorm van woorden op -ieel krijgt de eerste e een trema: officiële.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_tre_10",
+      "ruleId": "tekens.trema",
+      "mode": "mini_dictee",
+      "spokenSentence": "De club kreeg onverwacht sterke financiële steun van een nieuwe sponsor.",
+      "promptSentence": "De club kreeg onverwacht sterke ___ steun van een nieuwe sponsor.",
+      "clue": "Luister & typ (let op c en trema!)",
+      "expectedAnswer": "financiële",
+      "caseSensitive": false,
+      "commonMistake": "financiele",
+      "explanation": "Verbogen vorm van 'financieel': c + trema op de eerste e -> financiële.",
+      "topicTag": "Sport"
+    },
+    {
+      "id": "ex_apo_05",
+      "ruleId": "tekens.apostrof",
+      "mode": "typing",
+      "promptSentence": "Zijn grootste ___ zijn mountainbiken, drummen en video's monteren.",
+      "clue": "Pas aan: meervoud van 'hobby'",
+      "expectedAnswer": "hobby's",
+      "caseSensitive": false,
+      "commonMistake": "hobbys",
+      "explanation": "Na een enkele 'y' die als 'ie' klinkt, krijgt het meervoud op -s een apostrof: hobby's.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_apo_06",
+      "ruleId": "tekens.apostrof",
+      "mode": "quick_reflex",
+      "promptSentence": "Op dat kanaal verschijnen elke week twee nieuwe ___.",
+      "options": [
+        "video's",
+        "videos",
+        "videoos"
+      ],
+      "expectedAnswer": "video's",
+      "caseSensitive": false,
+      "explanation": "Na een enkele lange klinker ('o') schrijf je 's in het meervoud: video's.",
+      "topicTag": "YouTube"
+    },
+    {
+      "id": "ex_apo_07",
+      "ruleId": "tekens.apostrof",
+      "mode": "quick_reflex",
+      "promptSentence": "Dit spel heeft vijf verschillende ___ van moeilijkheidsgraad.",
+      "options": [
+        "niveaus",
+        "niveau's"
+      ],
+      "expectedAnswer": "niveaus",
+      "caseSensitive": false,
+      "explanation": "'eau' is een lettercombinatie (geen enkele klinker) -> GEEN apostrof: niveaus.",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_apo_08",
+      "ruleId": "tekens.apostrof",
+      "mode": "typing",
+      "promptSentence": "De vernieuwde ___ van de game zijn veel overzichtelijker geworden.",
+      "clue": "Pas aan: meervoud van 'menu'",
+      "expectedAnswer": "menu's",
+      "caseSensitive": false,
+      "commonMistake": "menus",
+      "explanation": "Na een enkele lange klinker ('u') krijgt het meervoud een apostrof: menu's.",
+      "topicTag": "Gaming"
+    },
+    {
+      "id": "ex_apo_09",
+      "ruleId": "tekens.apostrof",
+      "mode": "typing",
+      "promptSentence": "Mag ik ___ fiets even lenen om snel naar de bakker te rijden?",
+      "clue": "Pas aan: bezitsvorm van 'Alex'",
+      "expectedAnswer": "Alex'",
+      "caseSensitive": true,
+      "commonMistake": "Alex's",
+      "explanation": "Eindigt een naam op een sisklank (s, x, z), dan schrijf je bij bezit enkel een apostrof: Alex'.",
+      "topicTag": "Dagelijks leven"
+    },
+    {
+      "id": "ex_apo_10",
+      "ruleId": "tekens.apostrof",
+      "mode": "quick_reflex",
+      "promptSentence": "___ nieuwe koptelefoon heeft ongelooflijk goede noise cancelling.",
+      "options": [
+        "Emma's",
+        "Emmas",
+        "Emma'"
+      ],
+      "expectedAnswer": "Emma's",
+      "caseSensitive": true,
+      "explanation": "Na een enkele lange klinker ('a') schrijf je bij bezit 's: Emma's.",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_leen_06",
+      "ruleId": "leen.woorden",
+      "mode": "typing",
+      "promptSentence": "In de derde graad kun je een richting kiezen met het vak ___.",
+      "clue": "Synoniem voor 'gedragswetenschap' (Grieks leenwoord, begint met 'psy-')",
+      "expectedAnswer": "psychologie",
+      "caseSensitive": false,
+      "commonMistake": "psichologie",
+      "explanation": "Grieks leenwoord met 'psy-' en 'ch': psychologie.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_leen_07",
+      "ruleId": "leen.woorden",
+      "mode": "typing",
+      "promptSentence": "Elektrische bussen zijn een stuk beter voor het ___ in de stad.",
+      "clue": "Synoniem voor 'leefomgeving' (Frans leenwoord, begint met 'mi-')",
+      "expectedAnswer": "milieu",
+      "caseSensitive": false,
+      "commonMistake": "milleu",
+      "explanation": "Frans leenwoord: mi-li-eu (met 'ieu').",
+      "topicTag": "Natuur"
+    },
+    {
+      "id": "ex_leen_08",
+      "ruleId": "leen.woorden",
+      "mode": "quick_reflex",
+      "promptSentence": "Aan het einde van je betoog schrijf je een duidelijke ___.",
+      "options": [
+        "conclusie",
+        "konklusie",
+        "concluzie"
+      ],
+      "expectedAnswer": "conclusie",
+      "caseSensitive": false,
+      "explanation": "Latijns/Frans leenwoord: twee keer 'c' en één 's' -> conclusie.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_leen_09",
+      "ruleId": "leen.woorden",
+      "mode": "typing",
+      "promptSentence": "De nieuwe leerkracht Engels bleek vanaf de eerste les erg ___.",
+      "clue": "Synoniem voor 'aardig / vriendelijk' (begint met 'sym-', met y en th)",
+      "expectedAnswer": "sympathiek",
+      "caseSensitive": false,
+      "commonMistake": "simpatiek",
+      "explanation": "Grieks leenwoord: sym-pa-thiek (met 'y' en 'th').",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_leen_10",
+      "ruleId": "leen.woorden",
+      "mode": "mini_dictee",
+      "spokenSentence": "In Brugge en Antwerpen zie je prachtige historische architectuur.",
+      "promptSentence": "In Brugge en Antwerpen zie je prachtige historische ___.",
+      "clue": "Luister & typ (Grieks/Frans leenwoord met 'ch')",
+      "expectedAnswer": "architectuur",
+      "caseSensitive": false,
+      "commonMistake": "argitectuur",
+      "explanation": "Architectuur schrijf je met 'ch' (ar-chi-tec-tuur).",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_hfd_04",
+      "ruleId": "hoofd.letters",
+      "mode": "quick_reflex",
+      "promptSentence": "In de zomervakantie trekken veel Belgen met de wagen naar het ___ van Frankrijk.",
+      "options": [
+        "zuiden",
+        "Zuiden"
+      ],
+      "expectedAnswer": "zuiden",
+      "caseSensitive": true,
+      "explanation": "Gewone windstreken (het noorden, het zuiden) schrijf je met een kleine letter.",
+      "topicTag": "Reizen"
+    },
+    {
+      "id": "ex_hfd_05",
+      "ruleId": "hoofd.letters",
+      "mode": "quick_reflex",
+      "promptSentence": "In aardrijkskunde bespraken we de ligging van het ___.",
+      "options": [
+        "Midden-Oosten",
+        "midden-oosten"
+      ],
+      "expectedAnswer": "Midden-Oosten",
+      "caseSensitive": true,
+      "explanation": "Specifieke geografische regio's (het Midden-Oosten, West-Europa) krijgen hoofdletters.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_hfd_06",
+      "ruleId": "hoofd.letters",
+      "mode": "typing",
+      "promptSentence": "In het museum in Breendonk leerden we meer over de ___.",
+      "clue": "Pas aan: naam van de wereldoorlog van 1940–1945 (hoofdletters?)",
+      "expectedAnswer": "Tweede Wereldoorlog",
+      "caseSensitive": true,
+      "commonMistake": "tweede wereldoorlog",
+      "explanation": "Historische oorlogen krijgen hoofdletters: de Tweede Wereldoorlog.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_hfd_07",
+      "ruleId": "hoofd.letters",
+      "mode": "quick_reflex",
+      "promptSentence": "Zonder stabiel ___ loopt onze hele groepspresentatie in het honderd.",
+      "options": [
+        "internet",
+        "Internet"
+      ],
+      "expectedAnswer": "internet",
+      "caseSensitive": true,
+      "explanation": "'Internet' schrijf je in het Nederlands gewoon met een kleine letter!",
+      "topicTag": "Tech"
+    },
+    {
+      "id": "ex_hfd_08",
+      "ruleId": "hoofd.letters",
+      "mode": "typing",
+      "promptSentence": "De ___ haven is een van de grootste containerhavens van Europa.",
+      "clue": "Pas aan: bijvoeglijk naamwoord van 'Antwerpen' (hoofdletter?)",
+      "expectedAnswer": "Antwerpse",
+      "caseSensitive": true,
+      "commonMistake": "antwerpse",
+      "explanation": "Afleidingen van aardrijkskundige namen krijgen altijd een hoofdletter: Antwerpse.",
+      "topicTag": "België"
+    },
+    {
+      "id": "ex_hfd_09",
+      "ruleId": "hoofd.letters",
+      "mode": "quick_reflex",
+      "promptSentence": "Volgende week hebben we een mondelinge toets over ___ werkwoorden.",
+      "options": [
+        "Franse",
+        "franse"
+      ],
+      "expectedAnswer": "Franse",
+      "caseSensitive": true,
+      "explanation": "Afleidingen van landen en talen krijgen altijd een hoofdletter: Franse.",
+      "topicTag": "School"
+    },
+    {
+      "id": "ex_fj_05",
+      "ruleId": "basis.ei_ij_au_ou",
+      "mode": "foutenjacht",
+      "promptSentence": "Vind en verbeter de 3 spelfouten in dit sportverslag:",
+      "paragraph": "De klim in de Ardennen was zo stijl dat de helft van het peloton moest lossen. Gelukkig stonden er twintig autos van de ploegleiders klaar met bidons. Na de koers verhuiste het hele circus meteen naar het volgende dorp.",
+      "expectedAnswer": "steil|auto's|verhuisde",
+      "caseSensitive": false,
+      "explanation": "Homofoon (steil met ei), apostrof na lange klinker (auto's) en 't kofschip bij verhuizen (verhuisde).",
+      "topicTag": "Sport",
+      "foutenjachtTargets": [
+        {
+          "wrongToken": "stijl",
+          "correctToken": "steil",
+          "ruleId": "basis.ei_ij_au_ou",
+          "explanation": "'Steil' (ei) betekent schuin omhoog; 'stijl' (ij) is mode of manier."
+        },
+        {
+          "wrongToken": "autos",
+          "correctToken": "auto's",
+          "ruleId": "tekens.apostrof",
+          "explanation": "Meervoud op -s na een enkele lange klinker -> apostrof: auto's."
+        },
+        {
+          "wrongToken": "verhuiste",
+          "correctToken": "verhuisde",
+          "ruleId": "ww.kofschip_vt_vd",
+          "explanation": "Verhuizen -> verhuiz: 'z' zit niet in 't kofschip -> verhuisde."
+        }
+      ]
+    },
+    {
+      "id": "ex_fj_06",
+      "ruleId": "ww.kofschip_vt_vd",
+      "mode": "foutenjacht",
+      "promptSentence": "Vind en verbeter de 3 spelfouten in dit F1-bericht:",
+      "paragraph": "Voor de start beloofte de teambaas een gewaagde pitstopstrategie. Niemand had ooit gedacht dat zoiets in de laatste ronde kon zijn gebeurt. Toch bleek het podium achteraf heel reeel.",
+      "expectedAnswer": "beloofde|gebeurd|reëel",
+      "caseSensitive": false,
+      "explanation": "'t Kofschip bij beloven (beloofde), voltooid deelwoord (gebeurd) en trema (reëel).",
+      "topicTag": "F1",
+      "foutenjachtTargets": [
+        {
+          "wrongToken": "beloofte",
+          "correctToken": "beloofde",
+          "ruleId": "ww.kofschip_vt_vd",
+          "explanation": "Beloven -> belov: 'v' zit niet in 't kofschip -> beloofde."
+        },
+        {
+          "wrongToken": "gebeurt",
+          "correctToken": "gebeurd",
+          "ruleId": "ww.gebeurt_gebeurd",
+          "explanation": "Na hulpwerkwoord 'zijn' staat een voltooid deelwoord -> gebeurd."
+        },
+        {
+          "wrongToken": "reeel",
+          "correctToken": "reëel",
+          "ruleId": "tekens.trema",
+          "explanation": "Klinkerbotsing in één grondwoord -> trema op de tweede e: reëel."
+        }
+      ]
+    },
+    {
+      "id": "ex_fj_07",
+      "ruleId": "sam.tussen_s",
+      "mode": "foutenjacht",
+      "promptSentence": "Vind en verbeter de 3 spelfouten in dit nieuwsbericht:",
+      "paragraph": "De stationchef meldde dat de trein vertraging had door een autoongeluk aan de overweg. Gelukkig had ik thuis al een nieuwe podcast gedownloaded om de tijd te doden.",
+      "expectedAnswer": "stationschef|auto-ongeluk|gedownload",
+      "caseSensitive": false,
+      "explanation": "Tussen-s (stationschef), koppelteken bij klinkerbotsing (auto-ongeluk) en Engels leenwerkwoord (gedownload).",
+      "topicTag": "België",
+      "foutenjachtTargets": [
+        {
+          "wrongToken": "stationchef",
+          "correctToken": "stationschef",
+          "ruleId": "sam.tussen_s",
+          "explanation": "Je hoort een tussen-s tussen station en chef -> stationschef."
+        },
+        {
+          "wrongToken": "autoongeluk",
+          "correctToken": "auto-ongeluk",
+          "ruleId": "tekens.koppelteken",
+          "explanation": "Klinkerbotsing (o + o) in een samenstelling -> koppelteken: auto-ongeluk."
+        },
+        {
+          "wrongToken": "gedownloaded",
+          "correctToken": "gedownload",
+          "ruleId": "ww.engelse_leenww",
+          "explanation": "Stam eindigt al op een d-klank -> geen -ed: gedownload."
+        }
+      ]
+    },
+    {
+      "id": "ex_fj_08",
+      "ruleId": "tekens.trema",
+      "mode": "foutenjacht",
+      "promptSentence": "Vind en verbeter de 3 spelfouten in dit wetenschapsartikel:",
+      "paragraph": "Veel jongeren zijn enorm geinteresseerd in onderzoek naar nieuwe soorten bacterien. Gelukkig krijgt het laboratorium dit jaar extra finansieel budget van de universiteit.",
+      "expectedAnswer": "geïnteresseerd|bacteriën|financieel",
+      "caseSensitive": false,
+      "explanation": "Trema na 'ge-' (geïnteresseerd), trema in meervoud (bacteriën) en Frans leenwoord (financieel).",
+      "topicTag": "School",
+      "foutenjachtTargets": [
+        {
+          "wrongToken": "geinteresseerd",
+          "correctToken": "geïnteresseerd",
+          "ruleId": "tekens.trema",
+          "explanation": "Klinkerbotsing e + i na 'ge-' -> trema op de i: geïnteresseerd."
+        },
+        {
+          "wrongToken": "bacterien",
+          "correctToken": "bacteriën",
+          "ruleId": "tekens.trema",
+          "explanation": "Klinkerbotsing in een meervoud -> trema op de e: bacteriën."
+        },
+        {
+          "wrongToken": "finansieel",
+          "correctToken": "financieel",
+          "ruleId": "leen.woorden",
+          "explanation": "Financieel schrijf je met een 'c', niet met een 's'."
+        }
+      ]
+    },
+    {
+      "id": "ex_fj_09",
+      "ruleId": "tekens.apostrof",
+      "mode": "foutenjacht",
+      "promptSentence": "Vind en verbeter de 3 spelfouten in dit stadsbericht:",
+      "paragraph": "In de nieuwe coworkingruimte staan twintig ergonomische bureau's voor jonge ondernemers. Tijdens de middagpauze zitten alle café's op de hoek stampvol. Met een maandelijks abbonement mag je er elke dag werken.",
+      "expectedAnswer": "bureaus|cafés|abonnement",
+      "caseSensitive": false,
+      "explanation": "Geen apostrof na 'eau' (bureaus) of accent (cafés), en één b + twee n'en in abonnement.",
+      "topicTag": "België",
+      "foutenjachtTargets": [
+        {
+          "wrongToken": "bureau's",
+          "correctToken": "bureaus",
+          "ruleId": "tekens.apostrof",
+          "explanation": "'eau' is een lettercombinatie -> geen apostrof: bureaus."
+        },
+        {
+          "wrongToken": "café's",
+          "correctToken": "cafés",
+          "ruleId": "tekens.apostrof",
+          "explanation": "De 'é' heeft al een accent aigu -> geen apostrof: cafés."
+        },
+        {
+          "wrongToken": "abbonement",
+          "correctToken": "abonnement",
+          "ruleId": "leen.woorden",
+          "explanation": "Abonnement schrijf je met één 'b' en twee 'n'en."
+        }
+      ]
+    },
+    {
+      "id": "ex_fj_10",
+      "ruleId": "ww.bijvoeglijk_vd",
+      "mode": "foutenjacht",
+      "promptSentence": "Vind en verbeter de 3 spelfouten in dit weekendbericht:",
+      "paragraph": "Door de verwachtte storm bleven we binnen en aten we bijna een verbrandde pizza uit de oven. Ondertussen werd mijn console gelukkig automatisch geupdate naar de nieuwste versie.",
+      "expectedAnswer": "verwachte|verbrande|geüpdatet",
+      "caseSensitive": false,
+      "explanation": "Bijvoeglijk gebruikte voltooid deelwoorden (verwachte, verbrande) en Engels leenwerkwoord met trema (geüpdatet).",
+      "topicTag": "Gaming",
+      "foutenjachtTargets": [
+        {
+          "wrongToken": "verwachtte",
+          "correctToken": "verwachte",
+          "ruleId": "ww.bijvoeglijk_vd",
+          "explanation": "Bijvoeglijk gebruikt voltooid deelwoord -> zo kort mogelijk: verwachte."
+        },
+        {
+          "wrongToken": "verbrandde",
+          "correctToken": "verbrande",
+          "ruleId": "ww.bijvoeglijk_vd",
+          "explanation": "Bijvoeglijk gebruikt voltooid deelwoord -> zo kort mogelijk: verbrande."
+        },
+        {
+          "wrongToken": "geupdate",
+          "correctToken": "geüpdatet",
+          "ruleId": "ww.engelse_leenww",
+          "explanation": "Trema op de u na 'ge-' en 't kofschip -> geüpdatet."
         }
       ]
     }

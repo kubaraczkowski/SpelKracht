@@ -291,6 +291,7 @@ struct DrillSessionView: View {
 
         Task {
             await cloudSync.pushDailySummary(context: context)
+            await YouTubeSentenceService.shared.autoRefreshIfNeeded(context: context)
         }
     }
 

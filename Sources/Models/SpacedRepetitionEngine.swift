@@ -1,8 +1,14 @@
 import Foundation
 import SwiftData
 
-/// Builds Diagnostic, Daily, Focused, and Weekly Test sessions and updates SM-2-lite SRS + RuleMastery.
+/// Builds Diagnostic, Daily, Focused, and Weekly Test sessions with strong anti-repeat
+/// recency weighting and updates SM-2-lite SRS + RuleMastery.
 public enum SpacedRepetitionEngine {
+
+    private struct LastAttemptInfo {
+        let date: Date
+        let wasCorrect: Bool
+    }
 
     // MARK: - Session Builders
 
@@ -21,13 +27,17 @@ public enum SpacedRepetitionEngine {
     }
 
     /// Daily drill (~12 items):
+    /// - Strongly prefers unseen items and least-recently-seen items (avoids repeating recently
+    ///   answered correct questions within a 36-hour cooldown window).
     /// - 55% weak rules + active Parent Stealth Boosts + Personal Mistake Bank
     /// - 30% due spaced-repetition reviews
-    /// - 15% interleaved mastered curveballs
-    /// Always ends with 1 Foutenjacht paragraph if available.
+    /// - 15% interleaved curveballs
+    /// - Never repeats the same target word twice in one session.
+    /// - Always ends with 1 least-recently-seen Foutenjacht paragraph if available.
     public static func buildDailySession(context: ModelContext, targetCount: Int = 12) -> [ExerciseRecord] {
         let all = fetchExercises(context: context)
         let masteries = fetchMasteries(context: context)
+        let lastAttempts = fetchLastAttempts(context: context)
         let now = Date()
 
         let regularPool = all.filter { $0.mode != .foutenjacht }
@@ -43,17 +53,21 @@ public enum SpacedRepetitionEngine {
 
         var selected: [ExerciseRecord] = []
         var usedIds = Set<String>()
+        var usedAnswers = Set<String>()
 
         func appendFrom(_ pool: [ExerciseRecord], limit: Int) {
-            for item in pool.shuffled() where selected.count < targetCount - 1 {
-                guard !usedIds.contains(item.exerciseId) else { continue }
+            let ordered = prioritizeFresh(pool, lastAttempts: lastAttempts, now: now)
+            for item in ordered where selected.count < targetCount - 1 {
+                let normAnswer = SpellingJudge.normalize(item.expectedAnswer).localizedLowercase
+                guard !usedIds.contains(item.exerciseId), !usedAnswers.contains(normAnswer) else { continue }
                 selected.append(item)
                 usedIds.insert(item.exerciseId)
+                usedAnswers.insert(normAnswer)
                 if selected.count >= limit { break }
             }
         }
 
-        // 1) Weak & Stealth-boosted rules (~6 items)
+        // 1) Weak & Stealth-boosted rules (~6 items, fresh/unseen first!)
         let weakPool = regularPool.filter { weakRuleIds.contains($0.ruleId) }
         appendFrom(weakPool, limit: 6)
 
@@ -66,29 +80,55 @@ public enum SpacedRepetitionEngine {
 
         selected.shuffle()
 
-        // 4) Append 1 Foutenjacht paragraph at the end for real proofreading transfer
-        if let fj = foutenjachtPool.sorted(by: { $0.nextReviewDate < $1.nextReviewDate }).first {
+        // 4) Append 1 least-recently-seen Foutenjacht paragraph at the end
+        if let fj = prioritizeFresh(foutenjachtPool, lastAttempts: lastAttempts, now: now).first {
             selected.append(fj)
         }
 
         return selected
     }
 
-    /// Weekly Test (Weektoets): 20 mixed items covering all 3 tiers + 2 Foutenjacht paragraphs.
+    /// Weekly Test (Weektoets): 20 mixed items covering all 3 tiers + 2 Foutenjacht paragraphs,
+    /// preferring unseen / least-recently-seen questions with unique target words.
     public static func buildWeeklyTest(context: ModelContext, targetCount: Int = 20) -> [ExerciseRecord] {
         let all = fetchExercises(context: context)
-        let regular = all.filter { $0.mode != .foutenjacht }.shuffled()
-        let fj = all.filter { $0.mode == .foutenjacht }.shuffled()
+        let lastAttempts = fetchLastAttempts(context: context)
+        let now = Date()
 
-        var items = Array(regular.prefix(max(1, targetCount - min(2, fj.count))))
-        items.append(contentsOf: fj.prefix(2))
+        let regularOrdered = prioritizeFresh(
+            all.filter { $0.mode != .foutenjacht },
+            lastAttempts: lastAttempts,
+            now: now
+        )
+        let fjOrdered = prioritizeFresh(
+            all.filter { $0.mode == .foutenjacht },
+            lastAttempts: lastAttempts,
+            now: now
+        )
+
+        let regularLimit = max(1, targetCount - min(2, fjOrdered.count))
+        var items: [ExerciseRecord] = []
+        var usedAnswers = Set<String>()
+
+        for ex in regularOrdered where items.count < regularLimit {
+            let normAnswer = SpellingJudge.normalize(ex.expectedAnswer).localizedLowercase
+            guard !usedAnswers.contains(normAnswer) else { continue }
+            items.append(ex)
+            usedAnswers.insert(normAnswer)
+        }
+
+        items.shuffle()
+        items.append(contentsOf: fjOrdered.prefix(2))
         return items
     }
 
     /// Targeted rule drill when the user taps a specific rule in SkillMapView.
     public static func buildFocusedSession(ruleId: String, context: ModelContext) -> [ExerciseRecord] {
-        let matching = fetchExercises(context: context).filter { $0.ruleId == ruleId }.shuffled()
-        return Array(matching.prefix(10))
+        let lastAttempts = fetchLastAttempts(context: context)
+        let matching = fetchExercises(context: context)
+            .filter { $0.ruleId == ruleId && $0.mode != .foutenjacht }
+        let ordered = prioritizeFresh(matching, lastAttempts: lastAttempts, now: Date())
+        return Array(ordered.prefix(10))
     }
 
     // MARK: - Spaced Repetition & Mastery Updates
@@ -115,8 +155,8 @@ public enum SpacedRepetitionEngine {
         if wasCorrectFirstTry {
             exercise.repetitions += 1
             switch exercise.repetitions {
-            case 1: exercise.intervalDays = 1
-            case 2: exercise.intervalDays = 3
+            case 1: exercise.intervalDays = 2
+            case 2: exercise.intervalDays = 5
             default: exercise.intervalDays = min(30, round(exercise.intervalDays * exercise.easeFactor))
             }
             exercise.easeFactor = min(2.8, exercise.easeFactor + 0.1)
@@ -169,7 +209,7 @@ public enum SpacedRepetitionEngine {
             promptSentence: blanked,
             spokenSentence: mistake.contextSentence,
             paragraph: nil,
-            clue: "Eigen foutenbank (niet: \(mistake.wrongSpelling))",
+            clue: "Eigen foutenbank — typ de juiste spelling (niet: \(mistake.wrongSpelling))",
             options: nil,
             expectedAnswer: mistake.correctSpelling,
             caseSensitive: mistake.correctSpelling.first?.isUppercase == true,
@@ -184,7 +224,56 @@ public enum SpacedRepetitionEngine {
         return record
     }
 
-    // MARK: - Helpers
+    // MARK: - Anti-Repeat Prioritization & Helpers
+
+    /// Orders candidate exercises into 4 freshness tiers so the student sees unseen questions first,
+    /// then overdue/missed items, and avoids repeating recently answered correct items within 36 hours.
+    private static func prioritizeFresh(
+        _ pool: [ExerciseRecord],
+        lastAttempts: [String: LastAttemptInfo],
+        now: Date
+    ) -> [ExerciseRecord] {
+        let correctCooldown = now.addingTimeInterval(-36 * 3600)
+        let recentMissCooldown = now.addingTimeInterval(-4 * 3600)
+
+        var unseen: [ExerciseRecord] = []
+        var dueMissed: [ExerciseRecord] = []
+        var dueOldCorrect: [ExerciseRecord] = []
+        var recentlySeen: [ExerciseRecord] = []
+
+        for item in pool.shuffled() {
+            guard let last = lastAttempts[item.exerciseId] else {
+                unseen.append(item)
+                continue
+            }
+
+            if !last.wasCorrect && last.date < recentMissCooldown {
+                dueMissed.append(item)
+            } else if last.wasCorrect && last.date < correctCooldown && item.nextReviewDate <= now {
+                dueOldCorrect.append(item)
+            } else {
+                recentlySeen.append(item)
+            }
+        }
+
+        dueMissed.sort { (lastAttempts[$0.exerciseId]?.date ?? .distantPast) < (lastAttempts[$1.exerciseId]?.date ?? .distantPast) }
+        dueOldCorrect.sort { (lastAttempts[$0.exerciseId]?.date ?? .distantPast) < (lastAttempts[$1.exerciseId]?.date ?? .distantPast) }
+        recentlySeen.sort { (lastAttempts[$0.exerciseId]?.date ?? .distantPast) < (lastAttempts[$1.exerciseId]?.date ?? .distantPast) }
+
+        return unseen + dueMissed + dueOldCorrect + recentlySeen
+    }
+
+    private static func fetchLastAttempts(context: ModelContext) -> [String: LastAttemptInfo] {
+        let logs = (try? context.fetch(FetchDescriptor<AttemptLog>())) ?? []
+        var map: [String: LastAttemptInfo] = [:]
+        for log in logs {
+            if let existing = map[log.exerciseId], existing.date >= log.timestamp {
+                continue
+            }
+            map[log.exerciseId] = LastAttemptInfo(date: log.timestamp, wasCorrect: log.wasCorrectFirstTry)
+        }
+        return map
+    }
 
     private static func fetchExercises(context: ModelContext) -> [ExerciseRecord] {
         (try? context.fetch(FetchDescriptor<ExerciseRecord>())) ?? []

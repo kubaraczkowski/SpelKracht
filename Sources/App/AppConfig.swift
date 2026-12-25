@@ -34,13 +34,24 @@ public enum AppConfig {
         public static let sharedZoneOwnerName = "sk_shared_zone_owner_name"
         public static let geminiAPIKey = "sk_gemini_api_key"
         public static let youtubeChannelIDs = "sk_youtube_channel_ids"
+        public static let resolvedYouTubeHandles = "sk_resolved_yt_handles"
         public static let lastGeminiSyncISO = "sk_last_gemini_sync_iso"
+        public static let lastGeminiSyncTimestamp = "sk_last_gemini_sync_ts"
     }
 
-    // Default starter channels (MrBeast + Mark Rober) — editable in Parent View.
+    // Default starter channels (mix of tech, Belgian YouTube, football, space & challenges) — editable in Parent View.
+    // Supports both `UC...` channel IDs and `@handle` strings.
     public static let defaultYouTubeChannelIDs: [String] = [
         "UCX6OQ3DkcsbYNE6H8uQQuVA", // MrBeast
-        "UCY1kMZp36IQSyNx_9h4mpCg"  // Mark Rober
+        "UCY1kMZp36IQSyNx_9h4mpCg", // Mark Rober
+        "UCd6vEDS3SOhWbXZrxbrf_bw", // SAMTIME
+        "UCMiJRAwDNSNzuYeN2uWa0pA", // Mrwhosetheboss
+        "UCBJycsmduvYEL83R_U4JriQ", // MKBHD
+        "@TimonVerbeeck",           // Timon Verbeeck
+        "UCWV3obpZVGgJ3j9FVhEjF2Q", // Real Madrid
+        "UCtI0Hodo5o5dUb67FeUjDeA", // SpaceX (Starship)
+        "UCSUu1lih2RifWkKtDOJdsBA", // NASASpaceflight (Starship)
+        "UCHnyfMqiRRG1u-2MsSQLbXA"  // Veritasium
     ]
 
     public static var sharedDefaults: UserDefaults {
